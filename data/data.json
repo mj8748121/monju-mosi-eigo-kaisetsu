@@ -1,0 +1,6667 @@
+{
+ "narabi": [
+  {
+   "src": "2025 県模試7月",
+   "q": 1,
+   "lines": [
+    "A: Did you go to the beach yesterday?",
+    "B: Yes. {Q} the sea."
+   ],
+   "choices": [
+    "in",
+    "were",
+    "swimming",
+    "people",
+    "many"
+   ],
+   "ans": "オ→エ→イ→ウ→ア",
+   "full": [
+    "B: Yes. ",
+    "Many people were swimming in",
+    " the sea."
+   ],
+   "point": "過去進行形",
+   "alt": ""
+  },
+  {
+   "src": "2025 県模試7月",
+   "q": 2,
+   "lines": [
+    "A: Will you play soccer with us today?",
+    "B: No. I {Q} tired."
+   ],
+   "choices": [
+    "that",
+    "because",
+    "won't",
+    "I'm",
+    "do"
+   ],
+   "ans": "ウ→オ→ア→イ→エ",
+   "full": [
+    "B: No. I ",
+    "won't do that because I'm",
+    " tired."
+   ],
+   "point": "接続詞 because",
+   "alt": ""
+  },
+  {
+   "src": "2025 県模試7月",
+   "q": 3,
+   "lines": [
+    "A: David will leave Japan next month.",
+    "B: Yes, {Q}. I can talk with him on the phone."
+   ],
+   "choices": [
+    "I",
+    "sad",
+    "feel",
+    "but",
+    "don't"
+   ],
+   "ans": "エ→ア→オ→ウ→イ",
+   "full": [
+    "B: Yes, ",
+    "but I don't feel sad",
+    ". I can talk with him on the phone."
+   ],
+   "point": "接続詞 but／feel＋形容詞",
+   "alt": ""
+  },
+  {
+   "src": "2025 県模試8月",
+   "q": 1,
+   "lines": [
+    "A: Get up, Sally. {Q} now.",
+    "B: OK. Good morning, Mother."
+   ],
+   "choices": [
+    "breakfast",
+    "to",
+    "eat",
+    "it's",
+    "time"
+   ],
+   "ans": "エ→オ→イ→ウ→ア",
+   "full": [
+    "A: Get up, Sally. ",
+    "It's time to eat breakfast",
+    " now."
+   ],
+   "point": "It's time to ～",
+   "alt": ""
+  },
+  {
+   "src": "2025 県模試8月",
+   "q": 2,
+   "lines": [
+    "A: Did {Q} Japan next month?",
+    "B: No! Really? I want to have a party for her."
+   ],
+   "choices": [
+    "know",
+    "will",
+    "Mary",
+    "leave",
+    "you"
+   ],
+   "ans": "オ→ア→ウ→イ→エ",
+   "full": [
+    "A: Did ",
+    "you know Mary will leave",
+    " Japan next month?"
+   ],
+   "point": "know (that) ＋文",
+   "alt": ""
+  },
+  {
+   "src": "2025 県模試8月",
+   "q": 3,
+   "lines": [
+    "A: Which movie do you want to see?",
+    "B: This one. It looks {Q} movies."
+   ],
+   "choices": [
+    "most",
+    "the",
+    "the five",
+    "of",
+    "exciting"
+   ],
+   "ans": "イ→ア→オ→エ→ウ",
+   "full": [
+    "B: This one. It looks ",
+    "the most exciting of the five",
+    " movies."
+   ],
+   "point": "最上級 the most ～ of",
+   "alt": ""
+  },
+  {
+   "src": "2025 県模試12月",
+   "q": 1,
+   "lines": [
+    "A: Can you {Q}?",
+    "B: Wow, she is good at painting!"
+   ],
+   "choices": [
+    "the picture",
+    "painted",
+    "Ms. Gray",
+    "that",
+    "see"
+   ],
+   "ans": "オ→ア→エ→ウ→イ",
+   "full": [
+    "A: Can you ",
+    "see the picture that Ms. Gray painted",
+    "?"
+   ],
+   "point": "関係代名詞 that（目的格）",
+   "alt": ""
+  },
+  {
+   "src": "2025 県模試12月",
+   "q": 2,
+   "lines": [
+    "A: Why will you visit your grandfather next Sunday?",
+    "B: I'll {Q}."
+   ],
+   "choices": [
+    "his",
+    "help",
+    "car",
+    "him",
+    "wash"
+   ],
+   "ans": "イ→エ→オ→ア→ウ",
+   "full": [
+    "B: I'll ",
+    "help him wash his car",
+    "."
+   ],
+   "point": "help＋人＋動詞の原形",
+   "alt": ""
+  },
+  {
+   "src": "2025 県模試12月",
+   "q": 3,
+   "lines": [
+    "A: Is this your room?",
+    "B: No, it's my sister's. I have {Q} a long time."
+   ],
+   "choices": [
+    "for",
+    "room",
+    "my",
+    "wanted",
+    "own"
+   ],
+   "ans": "エ→ウ→オ→イ→ア",
+   "full": [
+    "B: No, it's my sister's. I have ",
+    "wanted my own room for",
+    " a long time."
+   ],
+   "point": "現在完了（継続）",
+   "alt": ""
+  },
+  {
+   "src": "2025 プレ1",
+   "q": 1,
+   "lines": [
+    "A: {Q} on your soccer team?",
+    "B: Twenty-one."
+   ],
+   "choices": [
+    "many",
+    "there",
+    "are",
+    "how",
+    "members"
+   ],
+   "ans": "エ→ア→オ→ウ→イ",
+   "full": [
+    "A: ",
+    "How many members are there",
+    " on your soccer team?"
+   ],
+   "point": "How many ～ are there",
+   "alt": ""
+  },
+  {
+   "src": "2025 プレ1",
+   "q": 2,
+   "lines": [
+    "A: It's Emi's birthday today.",
+    "B: Yes. I {Q}."
+   ],
+   "choices": [
+    "flowers",
+    "will",
+    "her",
+    "give",
+    "some"
+   ],
+   "ans": "イ→エ→ウ→オ→ア",
+   "full": [
+    "B: Yes. I ",
+    "will give her some flowers",
+    "."
+   ],
+   "point": "give＋人＋物",
+   "alt": ""
+  },
+  {
+   "src": "2025 プレ1",
+   "q": 3,
+   "lines": [
+    "A: Hi, Yuji. Did you {Q} to our school from Canada?",
+    "B: Yes, I heard that from my sister."
+   ],
+   "choices": [
+    "would",
+    "know",
+    "a new ALT",
+    "come",
+    "that"
+   ],
+   "ans": "イ→オ→ウ→ア→エ",
+   "full": [
+    "A: Hi, Yuji. Did you ",
+    "know that a new ALT would come",
+    " to our school from Canada?"
+   ],
+   "point": "know that ～／時制の一致",
+   "alt": ""
+  },
+  {
+   "src": "2025 プレ2",
+   "q": 1,
+   "lines": [
+    "A: Where is Meg?",
+    "B: She is in her room. {Q} for two hours."
+   ],
+   "choices": [
+    "been",
+    "a book",
+    "has",
+    "she",
+    "reading"
+   ],
+   "ans": "エ→ウ→ア→オ→イ",
+   "full": [
+    "B: She is in her room. ",
+    "She has been reading a book",
+    " for two hours."
+   ],
+   "point": "現在完了進行形",
+   "alt": ""
+  },
+  {
+   "src": "2025 プレ2",
+   "q": 2,
+   "lines": [
+    "A: Do you know Tom will come to Japan next month?",
+    "B: Yes. {Q}."
+   ],
+   "choices": [
+    "to",
+    "I'm",
+    "the news",
+    "hear",
+    "happy"
+   ],
+   "ans": "イ→オ→ア→エ→ウ",
+   "full": [
+    "B: Yes. ",
+    "I'm happy to hear the news",
+    "."
+   ],
+   "point": "感情の原因の不定詞",
+   "alt": ""
+  },
+  {
+   "src": "2025 プレ2",
+   "q": 3,
+   "lines": [
+    "A: That {Q} the station.",
+    "B: Oh, I see. Thank you."
+   ],
+   "choices": [
+    "the bus",
+    "to",
+    "is",
+    "goes",
+    "which"
+   ],
+   "ans": "ウ→ア→オ→エ→イ",
+   "full": [
+    "A: That ",
+    "is the bus which goes to",
+    " the station."
+   ],
+   "point": "関係代名詞 which（主格）",
+   "alt": ""
+  },
+  {
+   "src": "2024 県模試7月",
+   "q": 1,
+   "lines": [
+    "A: Bob, {Q}.",
+    "B: Oh, OK."
+   ],
+   "choices": [
+    "eat",
+    "something",
+    "let's",
+    "to",
+    "get"
+   ],
+   "ans": "ウ→オ→イ→エ→ア",
+   "full": [
+    "A: Bob, ",
+    "let's get something to eat",
+    "."
+   ],
+   "point": "something to ～（不定詞 形容詞的用法）",
+   "alt": ""
+  },
+  {
+   "src": "2024 県模試7月",
+   "q": 2,
+   "lines": [
+    "A: Excuse me. {Q} to the station?",
+    "B: Sure. Please follow me."
+   ],
+   "choices": [
+    "you",
+    "the way",
+    "show",
+    "can",
+    "me"
+   ],
+   "ans": "エ→ア→ウ→オ→イ",
+   "full": [
+    "A: Excuse me. ",
+    "Can you show me the way",
+    " to the station?"
+   ],
+   "point": "show＋人＋物",
+   "alt": ""
+  },
+  {
+   "src": "2024 県模試7月",
+   "q": 3,
+   "lines": [
+    "A: I {Q}, Mom.",
+    "B: Good. You can watch TV after dinner."
+   ],
+   "choices": [
+    "math",
+    "finished",
+    "six",
+    "studying",
+    "at"
+   ],
+   "ans": "イ→エ→ア→オ→ウ",
+   "full": [
+    "A: I ",
+    "finished studying math at six",
+    ", Mom."
+   ],
+   "point": "finish＋動名詞",
+   "alt": ""
+  },
+  {
+   "src": "2024 県模試8月",
+   "q": 1,
+   "lines": [
+    "A: Let's play video games together.",
+    "B: Sorry, I can't. I {Q} before dinner."
+   ],
+   "choices": [
+    "to",
+    "my",
+    "do",
+    "homework",
+    "have"
+   ],
+   "ans": "オ→ア→ウ→イ→エ",
+   "full": [
+    "B: Sorry, I can't. I ",
+    "have to do my homework",
+    " before dinner."
+   ],
+   "point": "have to ～",
+   "alt": ""
+  },
+  {
+   "src": "2024 県模試8月",
+   "q": 2,
+   "lines": [
+    "A: Will you give Kayo these flowers on her birthday?",
+    "B: Yes. I {Q}."
+   ],
+   "choices": [
+    "them",
+    "will",
+    "hope",
+    "like",
+    "she"
+   ],
+   "ans": "ウ→オ→イ→エ→ア",
+   "full": [
+    "B: Yes. I ",
+    "hope she will like them",
+    "."
+   ],
+   "point": "hope (that) ＋文",
+   "alt": ""
+  },
+  {
+   "src": "2024 県模試8月",
+   "q": 3,
+   "lines": [
+    "A: Tom, {Q} went to the summer festival?",
+    "B: Mary and Sally were."
+   ],
+   "choices": [
+    "you",
+    "was",
+    "when",
+    "who",
+    "there"
+   ],
+   "ans": "エ→イ→オ→ウ→ア",
+   "full": [
+    "A: Tom, ",
+    "who was there when you",
+    " went to the summer festival?"
+   ],
+   "point": "疑問詞 who（主語）＋接続詞 when",
+   "alt": ""
+  },
+  {
+   "src": "2024 県模試12月",
+   "q": 1,
+   "lines": [
+    "A: {Q}?",
+    "B: No. Let's take a picture with that snake."
+   ],
+   "choices": [
+    "snakes",
+    "you",
+    "of",
+    "are",
+    "afraid"
+   ],
+   "ans": "エ→イ→オ→ウ→ア",
+   "full": [
+    "A: ",
+    "Are you afraid of snakes",
+    "?"
+   ],
+   "point": "be afraid of ～",
+   "alt": ""
+  },
+  {
+   "src": "2024 県模試12月",
+   "q": 2,
+   "lines": [
+    "A: You have a friend in the U.K.",
+    "B: Yes. We often {Q}."
+   ],
+   "choices": [
+    "send",
+    "each",
+    "to",
+    "other",
+    "e-mails"
+   ],
+   "ans": "ア→オ→ウ→イ→エ",
+   "full": [
+    "B: Yes. We often ",
+    "send e-mails to each other",
+    "."
+   ],
+   "point": "each other",
+   "alt": ""
+  },
+  {
+   "src": "2024 県模試12月",
+   "q": 3,
+   "lines": [
+    "A: Look. This is {Q}.",
+    "B: Wow! It looks nice."
+   ],
+   "choices": [
+    "bag",
+    "my",
+    "a",
+    "made",
+    "mother"
+   ],
+   "ans": "ウ→ア→イ→オ→エ",
+   "full": [
+    "A: Look. This is ",
+    "a bag my mother made",
+    "."
+   ],
+   "point": "名詞を後ろから修飾（接触節）",
+   "alt": ""
+  },
+  {
+   "src": "2024 県模試1月",
+   "q": 1,
+   "lines": [
+    "A: I {Q} book.",
+    "B: Oh, it looks interesting."
+   ],
+   "choices": [
+    "you",
+    "this",
+    "read",
+    "want",
+    "to"
+   ],
+   "ans": "エ→ア→オ→ウ→イ",
+   "full": [
+    "A: I ",
+    "want you to read this",
+    " book."
+   ],
+   "point": "want＋人＋to ～",
+   "alt": ""
+  },
+  {
+   "src": "2024 県模試1月",
+   "q": 2,
+   "lines": [
+    "A: There is a cat over there.",
+    "B: It's the {Q}."
+   ],
+   "choices": [
+    "saw",
+    "cat",
+    "yesterday",
+    "I",
+    "that"
+   ],
+   "ans": "イ→オ→エ→ア→ウ",
+   "full": [
+    "B: It's the ",
+    "cat that I saw yesterday",
+    "."
+   ],
+   "point": "関係代名詞 that（目的格）",
+   "alt": ""
+  },
+  {
+   "src": "2024 県模試1月",
+   "q": 3,
+   "lines": [
+    "A: It was rainy this afternoon.",
+    "B: Yes. I couldn't {Q}."
+   ],
+   "choices": [
+    "because",
+    "of",
+    "tennis",
+    "that",
+    "play"
+   ],
+   "ans": "オ→ウ→ア→イ→エ",
+   "full": [
+    "B: Yes. I couldn't ",
+    "play tennis because of that",
+    "."
+   ],
+   "point": "because of ～",
+   "alt": ""
+  },
+  {
+   "src": "2024 県模試2月",
+   "q": 1,
+   "lines": [
+    "A: Both {Q} Japanese culture.",
+    "B: Really? I want to tell you about it."
+   ],
+   "choices": [
+    "interested",
+    "are",
+    "Tom",
+    "in",
+    "and I"
+   ],
+   "ans": "ウ→オ→イ→ア→エ",
+   "full": [
+    "A: Both ",
+    "Tom and I are interested in",
+    " Japanese culture."
+   ],
+   "point": "both A and B／be interested in",
+   "alt": ""
+  },
+  {
+   "src": "2024 県模試2月",
+   "q": 2,
+   "lines": [
+    "A: Do you {Q}?",
+    "B: Yes. It's September 20th."
+   ],
+   "choices": [
+    "birthday",
+    "when",
+    "Jun's",
+    "know",
+    "is"
+   ],
+   "ans": "エ→イ→ウ→ア→オ",
+   "full": [
+    "A: Do you ",
+    "know when Jun's birthday is",
+    "?"
+   ],
+   "point": "間接疑問",
+   "alt": ""
+  },
+  {
+   "src": "2024 県模試2月",
+   "q": 3,
+   "lines": [
+    "A: This box is heavy.",
+    "B: Oh, {Q} you."
+   ],
+   "choices": [
+    "carry",
+    "for",
+    "it",
+    "me",
+    "let"
+   ],
+   "ans": "オ→エ→ア→ウ→イ",
+   "full": [
+    "B: Oh, ",
+    "let me carry it for",
+    " you."
+   ],
+   "point": "let＋人＋動詞の原形",
+   "alt": ""
+  },
+  {
+   "src": "2024 プレ1",
+   "q": 1,
+   "lines": [
+    "A: Why did you go to the library yesterday?",
+    "B: Because {Q}."
+   ],
+   "choices": [
+    "study",
+    "wanted",
+    "I",
+    "English",
+    "to"
+   ],
+   "ans": "ウ→イ→オ→ア→エ",
+   "full": [
+    "B: Because ",
+    "I wanted to study English",
+    "."
+   ],
+   "point": "want to ～",
+   "alt": ""
+  },
+  {
+   "src": "2024 プレ1",
+   "q": 2,
+   "lines": [
+    "A: {Q} Okinawa today?",
+    "B: It's sunny and warm here."
+   ],
+   "choices": [
+    "weather",
+    "the",
+    "how",
+    "in",
+    "is"
+   ],
+   "ans": "ウ→オ→イ→ア→エ",
+   "full": [
+    "A: ",
+    "How is the weather in",
+    " Okinawa today?"
+   ],
+   "point": "疑問詞 how",
+   "alt": ""
+  },
+  {
+   "src": "2024 プレ1",
+   "q": 3,
+   "lines": [
+    "A: Does Masa run fast?",
+    "B: Yes. {Q} all the boys in his class."
+   ],
+   "choices": [
+    "runs",
+    "fastest",
+    "of",
+    "he",
+    "the"
+   ],
+   "ans": "エ→ア→オ→イ→ウ",
+   "full": [
+    "B: Yes. ",
+    "He runs the fastest of",
+    " all the boys in his class."
+   ],
+   "point": "最上級 the ～est of",
+   "alt": ""
+  },
+  {
+   "src": "2024 プレ2",
+   "q": 1,
+   "lines": [
+    "A: {Q} this afternoon?",
+    "B: Sounds nice!"
+   ],
+   "choices": [
+    "a",
+    "movie",
+    "how",
+    "about",
+    "watching"
+   ],
+   "ans": "ウ→エ→オ→ア→イ",
+   "full": [
+    "A: ",
+    "How about watching a movie",
+    " this afternoon?"
+   ],
+   "point": "How about ～ing",
+   "alt": ""
+  },
+  {
+   "src": "2024 プレ2",
+   "q": 2,
+   "lines": [
+    "A: Are you reading a book now?",
+    "B: Yes. {Q} a famous writer."
+   ],
+   "choices": [
+    "by",
+    "this",
+    "written",
+    "was",
+    "book"
+   ],
+   "ans": "イ→オ→エ→ウ→ア",
+   "full": [
+    "B: Yes. ",
+    "This book was written by",
+    " a famous writer."
+   ],
+   "point": "受け身",
+   "alt": ""
+  },
+  {
+   "src": "2024 プレ2",
+   "q": 3,
+   "lines": [
+    "A: What time do you get up every day?",
+    "B: At five. I {Q} my mother."
+   ],
+   "choices": [
+    "up",
+    "to",
+    "early",
+    "get",
+    "help"
+   ],
+   "ans": "エ→ア→ウ→イ→オ",
+   "full": [
+    "B: At five. I ",
+    "get up early to help",
+    " my mother."
+   ],
+   "point": "不定詞（目的）",
+   "alt": ""
+  },
+  {
+   "src": "2024 プレ3",
+   "q": 1,
+   "lines": [
+    "A: Do you {Q} with the work?",
+    "B: Sure, that sounds nice! I can finish it earlier if you help me."
+   ],
+   "choices": [
+    "me",
+    "you",
+    "help",
+    "to",
+    "want"
+   ],
+   "ans": "オ→ア→エ→ウ→イ",
+   "full": [
+    "A: Do you ",
+    "want me to help you",
+    " with the work?"
+   ],
+   "point": "want＋人＋to ～",
+   "alt": ""
+  },
+  {
+   "src": "2024 プレ3",
+   "q": 2,
+   "lines": [
+    "A: This is {Q} for.",
+    "B: Oh, really? I've already read it. It was interesting!"
+   ],
+   "choices": [
+    "book",
+    "looking",
+    "the",
+    "been",
+    "I've"
+   ],
+   "ans": "ウ→ア→オ→エ→イ",
+   "full": [
+    "A: This is ",
+    "the book I've been looking",
+    " for."
+   ],
+   "point": "接触節／現在完了進行形",
+   "alt": ""
+  },
+  {
+   "src": "2024 プレ3",
+   "q": 3,
+   "lines": [
+    "A: Do you know {Q} there?",
+    "B: Of course. He is my brother, John."
+   ],
+   "choices": [
+    "lunch",
+    "the",
+    "having",
+    "boy",
+    "over"
+   ],
+   "ans": "イ→エ→ウ→ア→オ",
+   "full": [
+    "A: Do you know ",
+    "the boy having lunch over",
+    " there?"
+   ],
+   "point": "現在分詞の後置修飾",
+   "alt": ""
+  },
+  {
+   "src": "2024 プレファイナル",
+   "q": 1,
+   "lines": [
+    "A: How {Q}, Miyu?",
+    "B: You should write many letters to your friends in Japanese."
+   ],
+   "choices": [
+    "writing",
+    "I",
+    "Japanese",
+    "can",
+    "practice"
+   ],
+   "ans": "エ→イ→オ→ア→ウ",
+   "full": [
+    "A: How ",
+    "can I practice writing Japanese",
+    ", Miyu?"
+   ],
+   "point": "practice＋動名詞",
+   "alt": ""
+  },
+  {
+   "src": "2024 プレファイナル",
+   "q": 2,
+   "lines": [
+    "A: {Q} this problem?",
+    "B: OK. Give me a minute."
+   ],
+   "choices": [
+    "you",
+    "can",
+    "me",
+    "solve",
+    "help"
+   ],
+   "ans": "イ→ア→オ→ウ→エ",
+   "full": [
+    "A: ",
+    "Can you help me solve",
+    " this problem?"
+   ],
+   "point": "help＋人＋動詞の原形",
+   "alt": ""
+  },
+  {
+   "src": "2024 プレファイナル",
+   "q": 3,
+   "lines": [
+    "A: Was {Q} interesting?",
+    "B: Yes. I want to see it again with you."
+   ],
+   "choices": [
+    "you",
+    "movie",
+    "yesterday",
+    "the",
+    "saw"
+   ],
+   "ans": "エ→イ→ア→オ→ウ",
+   "full": [
+    "A: Was ",
+    "the movie you saw yesterday",
+    " interesting?"
+   ],
+   "point": "名詞を後ろから修飾（接触節）",
+   "alt": ""
+  },
+  {
+   "src": "2023 県模試7月",
+   "q": 1,
+   "lines": [
+    "A: If you like this flower, you can see it in the park.",
+    "B: That's great. {Q}."
+   ],
+   "choices": [
+    "there",
+    "to",
+    "go",
+    "like",
+    "I'd"
+   ],
+   "ans": "オ→エ→イ→ウ→ア",
+   "full": [
+    "B: That's great. ",
+    "I'd like to go there",
+    "."
+   ],
+   "point": "would like to ～",
+   "alt": ""
+  },
+  {
+   "src": "2023 県模試7月",
+   "q": 2,
+   "lines": [
+    "A: I want some books to read during the summer vacation.",
+    "B: Well, there are many good books, but I {Q} of all."
+   ],
+   "choices": [
+    "that",
+    "is",
+    "the best",
+    "this book",
+    "think"
+   ],
+   "ans": "オ→ア→エ→イ→ウ",
+   "full": [
+    "B: Well, there are many good books, but I ",
+    "think that this book is the best",
+    " of all."
+   ],
+   "point": "think that ～／最上級",
+   "alt": ""
+  },
+  {
+   "src": "2023 県模試7月",
+   "q": 3,
+   "lines": [
+    "A: {Q}, blue or green?",
+    "B: I love blue. It's the color of the sea."
+   ],
+   "choices": [
+    "you",
+    "better",
+    "which",
+    "like",
+    "do"
+   ],
+   "ans": "ウ→オ→ア→エ→イ",
+   "full": [
+    "A: ",
+    "Which do you like better",
+    ", blue or green?"
+   ],
+   "point": "Which do you like better",
+   "alt": ""
+  },
+  {
+   "src": "2023 県模試8月",
+   "q": 1,
+   "lines": [
+    "A: What do you think about listening to English songs?",
+    "B: It's {Q} English."
+   ],
+   "choices": [
+    "learn",
+    "one",
+    "to",
+    "the best ways",
+    "of"
+   ],
+   "ans": "イ→オ→エ→ウ→ア",
+   "full": [
+    "B: It's ",
+    "one of the best ways to learn",
+    " English."
+   ],
+   "point": "one of the ＋複数名詞／不定詞",
+   "alt": ""
+  },
+  {
+   "src": "2023 県模試8月",
+   "q": 2,
+   "lines": [
+    "A: I watched the basketball game on TV last night.",
+    "B: How was it? {Q} that time."
+   ],
+   "choices": [
+    "was",
+    "at",
+    "taking",
+    "I",
+    "a bath"
+   ],
+   "ans": "エ→ア→ウ→オ→イ",
+   "full": [
+    "B: How was it? ",
+    "I was taking a bath at",
+    " that time."
+   ],
+   "point": "過去進行形",
+   "alt": ""
+  },
+  {
+   "src": "2023 県模試8月",
+   "q": 3,
+   "lines": [
+    "A: You are a great baseball player. I {Q} in the future.",
+    "B: Thank you. Let's play together someday."
+   ],
+   "choices": [
+    "want",
+    "be",
+    "like",
+    "to",
+    "you"
+   ],
+   "ans": "ア→エ→イ→ウ→オ",
+   "full": [
+    "A: You are a great baseball player. I ",
+    "want to be like you",
+    " in the future."
+   ],
+   "point": "want to ～／前置詞 like",
+   "alt": ""
+  },
+  {
+   "src": "2023 県模試12月",
+   "q": 1,
+   "lines": [
+    "A: I like this cake. Where did you buy it?",
+    "B: I made it. To be a chef {Q}."
+   ],
+   "choices": [
+    "dreams",
+    "one",
+    "is",
+    "my",
+    "of"
+   ],
+   "ans": "ウ→イ→オ→エ→ア",
+   "full": [
+    "B: I made it. To be a chef ",
+    "is one of my dreams",
+    "."
+   ],
+   "point": "one of ～",
+   "alt": ""
+  },
+  {
+   "src": "2023 県模試12月",
+   "q": 2,
+   "lines": [
+    "A: Mike and I {Q} yesterday.",
+    "B: That's good. It's a good place to study."
+   ],
+   "choices": [
+    "to",
+    "visited",
+    "study",
+    "math",
+    "the library"
+   ],
+   "ans": "イ→オ→ア→ウ→エ",
+   "full": [
+    "A: Mike and I ",
+    "visited the library to study math",
+    " yesterday."
+   ],
+   "point": "不定詞（目的）",
+   "alt": ""
+  },
+  {
+   "src": "2023 県模試12月",
+   "q": 3,
+   "lines": [
+    "A: Do you know Hamabe Restaurant? The pizza is very good.",
+    "B: Yes, I like the restaurant, too. I think {Q} restaurant in the city."
+   ],
+   "choices": [
+    "is",
+    "most",
+    "the",
+    "it",
+    "famous"
+   ],
+   "ans": "エ→ア→ウ→イ→オ",
+   "full": [
+    "B: Yes, I like the restaurant, too. I think ",
+    "it is the most famous",
+    " restaurant in the city."
+   ],
+   "point": "最上級 the most ～",
+   "alt": ""
+  },
+  {
+   "src": "2023 県模試1月",
+   "q": 1,
+   "lines": [
+    "A: I need another large box like this one.",
+    "B: Well, I {Q} large as this one."
+   ],
+   "choices": [
+    "as",
+    "think",
+    "is",
+    "that",
+    "box"
+   ],
+   "ans": "イ→エ→オ→ウ→ア",
+   "full": [
+    "B: Well, I ",
+    "think that box is as",
+    " large as this one."
+   ],
+   "point": "as ～ as",
+   "alt": ""
+  },
+  {
+   "src": "2023 県模試1月",
+   "q": 2,
+   "lines": [
+    "A: I {Q} me last month.",
+    "B: Wow, it's cool! I want the same one."
+   ],
+   "choices": [
+    "the pencil case",
+    "my father",
+    "for",
+    "like",
+    "bought"
+   ],
+   "ans": "エ→ア→イ→オ→ウ",
+   "full": [
+    "A: I ",
+    "like the pencil case my father bought for",
+    " me last month."
+   ],
+   "point": "名詞を後ろから修飾（接触節）",
+   "alt": ""
+  },
+  {
+   "src": "2023 県模試1月",
+   "q": 3,
+   "lines": [
+    "A: Do you {Q} the best?",
+    "B: I don't know. Why don't you ask him?"
+   ],
+   "choices": [
+    "Ken",
+    "which",
+    "know",
+    "season",
+    "likes"
+   ],
+   "ans": "ウ→イ→エ→ア→オ",
+   "full": [
+    "A: Do you ",
+    "know which season Ken likes",
+    " the best?"
+   ],
+   "point": "間接疑問",
+   "alt": ""
+  },
+  {
+   "src": "2023 県模試2月",
+   "q": 1,
+   "lines": [
+    "A: Are you reading {Q} last week?",
+    "B: Yes, I am. It's very interesting."
+   ],
+   "choices": [
+    "you",
+    "I",
+    "the history book",
+    "to",
+    "gave"
+   ],
+   "ans": "ウ→イ→オ→エ→ア",
+   "full": [
+    "A: Are you reading ",
+    "the history book I gave to you",
+    " last week?"
+   ],
+   "point": "名詞を後ろから修飾（接触節）",
+   "alt": ""
+  },
+  {
+   "src": "2023 県模試2月",
+   "q": 2,
+   "lines": [
+    "A: Can you go skating with me next Sunday? I {Q} how to skate.",
+    "B: Sure. I can go with you."
+   ],
+   "choices": [
+    "teach",
+    "to",
+    "me",
+    "you",
+    "want"
+   ],
+   "ans": "オ→エ→イ→ア→ウ",
+   "full": [
+    "A: Can you go skating with me next Sunday? I ",
+    "want you to teach me",
+    " how to skate."
+   ],
+   "point": "want＋人＋to ～",
+   "alt": ""
+  },
+  {
+   "src": "2023 県模試2月",
+   "q": 3,
+   "lines": [
+    "A: I hear {Q} Australia this summer.",
+    "B: Yes, I'm excited. I hope I will have a good time."
+   ],
+   "choices": [
+    "are",
+    "you",
+    "visit",
+    "going",
+    "to"
+   ],
+   "ans": "イ→ア→エ→オ→ウ",
+   "full": [
+    "A: I hear ",
+    "you are going to visit",
+    " Australia this summer."
+   ],
+   "point": "be going to ～",
+   "alt": ""
+  },
+  {
+   "src": "2023 プレ1",
+   "q": 1,
+   "lines": [
+    "A: Where are you now?",
+    "B: I'm in my room. {Q} now."
+   ],
+   "choices": [
+    "am",
+    "to",
+    "listening",
+    "music",
+    "I"
+   ],
+   "ans": "オ→ア→ウ→イ→エ",
+   "full": [
+    "B: I'm in my room. ",
+    "I am listening to music",
+    " now."
+   ],
+   "point": "現在進行形／listen to",
+   "alt": ""
+  },
+  {
+   "src": "2023 プレ1",
+   "q": 2,
+   "lines": [
+    "A: Karen, {Q} with you?",
+    "B: My sister and brother did."
+   ],
+   "choices": [
+    "the",
+    "who",
+    "to",
+    "library",
+    "went"
+   ],
+   "ans": "イ→オ→ウ→ア→エ",
+   "full": [
+    "A: Karen, ",
+    "who went to the library",
+    " with you?"
+   ],
+   "point": "疑問詞 who（主語）",
+   "alt": ""
+  },
+  {
+   "src": "2023 プレ1",
+   "q": 3,
+   "lines": [
+    "A: I hear you will go to Osaka.",
+    "B: Yes. I am going to go there with my family next week. I will {Q} I come back."
+   ],
+   "choices": [
+    "when",
+    "some",
+    "you",
+    "pictures",
+    "show"
+   ],
+   "ans": "オ→ウ→イ→エ→ア",
+   "full": [
+    "B: Yes. I am going to go there with my family next week. I will ",
+    "show you some pictures when",
+    " I come back."
+   ],
+   "point": "show＋人＋物／接続詞 when",
+   "alt": ""
+  },
+  {
+   "src": "2023 プレ2",
+   "q": 1,
+   "lines": [
+    "A: How was the weather in Fukuoka today?",
+    "B: It was sunny. The {Q}."
+   ],
+   "choices": [
+    "sky",
+    "happy",
+    "us",
+    "blue",
+    "made"
+   ],
+   "ans": "エ→ア→オ→ウ→イ",
+   "full": [
+    "B: It was sunny. The ",
+    "blue sky made us happy",
+    "."
+   ],
+   "point": "make＋人＋形容詞",
+   "alt": ""
+  },
+  {
+   "src": "2023 プレ2",
+   "q": 2,
+   "lines": [
+    "A: It was {Q} the question in English.",
+    "B: I don't think so. Your English was very good."
+   ],
+   "choices": [
+    "for",
+    "difficult",
+    "to",
+    "me",
+    "answer"
+   ],
+   "ans": "イ→ア→エ→ウ→オ",
+   "full": [
+    "A: It was ",
+    "difficult for me to answer",
+    " the question in English."
+   ],
+   "point": "It is ～ for 人 to ...",
+   "alt": ""
+  },
+  {
+   "src": "2023 プレ2",
+   "q": 3,
+   "lines": [
+    "A: Do you know Misaki?",
+    "B: Yes, of course. I {Q} was ten."
+   ],
+   "choices": [
+    "she",
+    "known",
+    "since",
+    "have",
+    "her"
+   ],
+   "ans": "エ→イ→オ→ウ→ア",
+   "full": [
+    "B: Yes, of course. I ",
+    "have known her since she",
+    " was ten."
+   ],
+   "point": "現在完了（継続）",
+   "alt": ""
+  },
+  {
+   "src": "2023 プレ3",
+   "q": 1,
+   "lines": [
+    "A: John, shall I help you for the party?",
+    "B: Thank you, Nana. Can {Q} on the way?"
+   ],
+   "choices": [
+    "something",
+    "drink",
+    "buy",
+    "you",
+    "to"
+   ],
+   "ans": "エ→ウ→ア→オ→イ",
+   "full": [
+    "B: Thank you, Nana. Can ",
+    "you buy something to drink",
+    " on the way?"
+   ],
+   "point": "something to ～",
+   "alt": ""
+  },
+  {
+   "src": "2023 プレ3",
+   "q": 2,
+   "lines": [
+    "A: Kota, what are you doing?",
+    "B: I am reading an e-mail {Q}. It's interesting!"
+   ],
+   "choices": [
+    "my",
+    "from",
+    "abroad",
+    "cousin",
+    "living"
+   ],
+   "ans": "イ→ア→エ→オ→ウ",
+   "full": [
+    "B: I am reading an e-mail ",
+    "from my cousin living abroad",
+    ". It's interesting!"
+   ],
+   "point": "現在分詞の後置修飾",
+   "alt": ""
+  },
+  {
+   "src": "2023 プレ3",
+   "q": 3,
+   "lines": [
+    "A: Mei, your cookies were very good. I loved them!",
+    "B: Thank you. My aunt {Q} them."
+   ],
+   "choices": [
+    "me",
+    "to",
+    "taught",
+    "make",
+    "how"
+   ],
+   "ans": "ウ→ア→オ→イ→エ",
+   "full": [
+    "B: Thank you. My aunt ",
+    "taught me how to make",
+    " them."
+   ],
+   "point": "how to ～",
+   "alt": ""
+  },
+  {
+   "src": "2023 プレファイナル",
+   "q": 1,
+   "lines": [
+    "A: Who's that {Q}?",
+    "B: Oh, she's Minami. She lives next door to me."
+   ],
+   "choices": [
+    "hair",
+    "who",
+    "has",
+    "long",
+    "girl"
+   ],
+   "ans": "オ→イ→ウ→エ→ア",
+   "full": [
+    "A: Who's that ",
+    "girl who has long hair",
+    "?"
+   ],
+   "point": "関係代名詞 who（主格）",
+   "alt": ""
+  },
+  {
+   "src": "2023 プレファイナル",
+   "q": 2,
+   "lines": [
+    "A: Look! These are the pictures I took in Kyoto. I'll send them to my mother.",
+    "B: They're beautiful. I'm {Q}."
+   ],
+   "choices": [
+    "she",
+    "them",
+    "like",
+    "sure",
+    "will"
+   ],
+   "ans": "エ→ア→オ→ウ→イ",
+   "full": [
+    "B: They're beautiful. I'm ",
+    "sure she will like them",
+    "."
+   ],
+   "point": "I'm sure (that) ～",
+   "alt": ""
+  },
+  {
+   "src": "2023 プレファイナル",
+   "q": 3,
+   "lines": [
+    "A: John, you look tired. How {Q}?",
+    "B: For one and a half hours, but I will practice for another thirty minutes."
+   ],
+   "choices": [
+    "you",
+    "swimming",
+    "been",
+    "have",
+    "long"
+   ],
+   "ans": "オ→エ→ア→ウ→イ",
+   "full": [
+    "A: John, you look tired. How ",
+    "long have you been swimming",
+    "?"
+   ],
+   "point": "現在完了進行形",
+   "alt": ""
+  },
+  {
+   "src": "2022 県模試7月",
+   "q": 1,
+   "lines": [
+    "A: Are you free this afternoon?",
+    "B: No, I'm not. I have a {Q}."
+   ],
+   "choices": [
+    "to",
+    "of",
+    "lot",
+    "things",
+    "do"
+   ],
+   "ans": "ウ→イ→エ→ア→オ",
+   "full": [
+    "B: No, I'm not. I have a ",
+    "lot of things to do",
+    "."
+   ],
+   "point": "a lot of ～／不定詞 形容詞的用法",
+   "alt": ""
+  },
+  {
+   "src": "2022 県模試7月",
+   "q": 2,
+   "lines": [
+    "A: Mai, {Q}?",
+    "B: Of course. Here you are."
+   ],
+   "choices": [
+    "I",
+    "use",
+    "pen",
+    "your",
+    "can"
+   ],
+   "ans": "オ→ア→イ→エ→ウ",
+   "full": [
+    "A: Mai, ",
+    "can I use your pen",
+    "?"
+   ],
+   "point": "Can I ～?",
+   "alt": ""
+  },
+  {
+   "src": "2022 県模試7月",
+   "q": 3,
+   "lines": [
+    "A: {Q} in Japan, Taro?",
+    "B: I think it's August."
+   ],
+   "choices": [
+    "month",
+    "the",
+    "what",
+    "is",
+    "hottest"
+   ],
+   "ans": "ウ→エ→イ→オ→ア",
+   "full": [
+    "A: ",
+    "What is the hottest month",
+    " in Japan, Taro?"
+   ],
+   "point": "最上級",
+   "alt": "ウ→ア→エ→イ→オ も正解"
+  },
+  {
+   "src": "2022 県模試8月",
+   "q": 1,
+   "lines": [
+    "A: How is your new life in Hokkaido?",
+    "B: It's very nice. Everyone {Q}."
+   ],
+   "choices": [
+    "very",
+    "to",
+    "is",
+    "me",
+    "kind"
+   ],
+   "ans": "ウ→ア→オ→イ→エ",
+   "full": [
+    "B: It's very nice. Everyone ",
+    "is very kind to me",
+    "."
+   ],
+   "point": "be kind to ～",
+   "alt": ""
+  },
+  {
+   "src": "2022 県模試8月",
+   "q": 2,
+   "lines": [
+    "A: Who {Q} I was out?",
+    "B: Mr. Smith did."
+   ],
+   "choices": [
+    "room",
+    "into",
+    "came",
+    "when",
+    "my"
+   ],
+   "ans": "ウ→イ→オ→ア→エ",
+   "full": [
+    "A: Who ",
+    "came into my room when",
+    " I was out?"
+   ],
+   "point": "疑問詞 who（主語）＋接続詞 when",
+   "alt": ""
+  },
+  {
+   "src": "2022 県模試8月",
+   "q": 3,
+   "lines": [
+    "A: I heard you visited Australia last week. What {Q} visit next?",
+    "B: The U.S. I want to go there someday."
+   ],
+   "choices": [
+    "you",
+    "do",
+    "to",
+    "want",
+    "country"
+   ],
+   "ans": "オ→イ→ア→エ→ウ",
+   "full": [
+    "A: I heard you visited Australia last week. What ",
+    "country do you want to",
+    " visit next?"
+   ],
+   "point": "What ＋名詞／want to ～",
+   "alt": ""
+  },
+  {
+   "src": "2022 県模試12月",
+   "q": 1,
+   "lines": [
+    "A: We {Q} the zoo tomorrow.",
+    "B: Really? Me, too. How about going there together?"
+   ],
+   "choices": [
+    "going",
+    "to",
+    "go",
+    "are",
+    "to"
+   ],
+   "ans": "エ→ア→イ→ウ→オ",
+   "full": [
+    "A: We ",
+    "are going to go to",
+    " the zoo tomorrow."
+   ],
+   "point": "be going to ～",
+   "alt": "イとオは入れかえても正解"
+  },
+  {
+   "src": "2022 県模試12月",
+   "q": 2,
+   "lines": [
+    "A: Is {Q} wrote last year?",
+    "B: Yes, it is. He is a writer."
+   ],
+   "choices": [
+    "book",
+    "your",
+    "the",
+    "this",
+    "uncle"
+   ],
+   "ans": "エ→ウ→ア→イ→オ",
+   "full": [
+    "A: Is ",
+    "this the book your uncle",
+    " wrote last year?"
+   ],
+   "point": "名詞を後ろから修飾（接触節）",
+   "alt": ""
+  },
+  {
+   "src": "2022 県模試12月",
+   "q": 3,
+   "lines": [
+    "A: You {Q} doing exercise.",
+    "B: OK. I'll have some water."
+   ],
+   "choices": [
+    "have",
+    "to",
+    "something",
+    "before",
+    "drink"
+   ],
+   "ans": "ア→イ→オ→ウ→エ",
+   "full": [
+    "A: You ",
+    "have to drink something before",
+    " doing exercise."
+   ],
+   "point": "have to ～／前置詞＋動名詞",
+   "alt": ""
+  },
+  {
+   "src": "2022 県模試1月",
+   "q": 1,
+   "lines": [
+    "A: Could you {Q} to the station?",
+    "B: Sure. Go along this street, and you will see it."
+   ],
+   "choices": [
+    "me",
+    "to",
+    "tell",
+    "how",
+    "get"
+   ],
+   "ans": "ウ→ア→エ→イ→オ",
+   "full": [
+    "A: Could you ",
+    "tell me how to get",
+    " to the station?"
+   ],
+   "point": "how to ～",
+   "alt": ""
+  },
+  {
+   "src": "2022 県模試1月",
+   "q": 2,
+   "lines": [
+    "A: Can you see that woman {Q}?",
+    "B: Yes, I can see her over there. She is reading a book."
+   ],
+   "choices": [
+    "who",
+    "under",
+    "the tree",
+    "sitting",
+    "is"
+   ],
+   "ans": "ア→オ→エ→イ→ウ",
+   "full": [
+    "A: Can you see that woman ",
+    "who is sitting under the tree",
+    "?"
+   ],
+   "point": "関係代名詞 who（主格）",
+   "alt": ""
+  },
+  {
+   "src": "2022 県模試1月",
+   "q": 3,
+   "lines": [
+    "A: {Q} these questions?",
+    "B: No, I don't think it's difficult."
+   ],
+   "choices": [
+    "hard",
+    "is",
+    "to",
+    "answer",
+    "it"
+   ],
+   "ans": "イ→オ→ア→ウ→エ",
+   "full": [
+    "A: ",
+    "Is it hard to answer",
+    " these questions?"
+   ],
+   "point": "It is ～ to ...",
+   "alt": ""
+  },
+  {
+   "src": "2022 県模試2月",
+   "q": 1,
+   "lines": [
+    "A: What did you do last night?",
+    "B: {Q}."
+   ],
+   "choices": [
+    "do",
+    "my sister",
+    "helped",
+    "her homework",
+    "I"
+   ],
+   "ans": "オ→ウ→イ→ア→エ",
+   "full": [
+    "B: ",
+    "I helped my sister do her homework",
+    "."
+   ],
+   "point": "help＋人＋動詞の原形",
+   "alt": ""
+  },
+  {
+   "src": "2022 県模試2月",
+   "q": 2,
+   "lines": [
+    "A: I'm surprised that Tim's dog is very small.",
+    "B: Yes, she is small. But she {Q} they play with a ball."
+   ],
+   "choices": [
+    "faster",
+    "when",
+    "Tim",
+    "than",
+    "runs"
+   ],
+   "ans": "オ→ア→エ→ウ→イ",
+   "full": [
+    "B: Yes, she is small. But she ",
+    "runs faster than Tim when",
+    " they play with a ball."
+   ],
+   "point": "比較級 ～er than",
+   "alt": ""
+  },
+  {
+   "src": "2022 県模試2月",
+   "q": 3,
+   "lines": [
+    "A: If you're hungry and you {Q}, please buy something.",
+    "B: OK. I'll go to the store."
+   ],
+   "choices": [
+    "to",
+    "eat",
+    "anything",
+    "have",
+    "don't"
+   ],
+   "ans": "オ→エ→ウ→ア→イ",
+   "full": [
+    "A: If you're hungry and you ",
+    "don't have anything to eat",
+    ", please buy something."
+   ],
+   "point": "anything to ～",
+   "alt": ""
+  },
+  {
+   "src": "2022 プレ1",
+   "q": 1,
+   "lines": [
+    "A: I {Q} breakfast this morning.",
+    "B: OK. Let's eat something at that shop."
+   ],
+   "choices": [
+    "have",
+    "eat",
+    "to",
+    "didn't",
+    "time"
+   ],
+   "ans": "エ→ア→オ→ウ→イ",
+   "full": [
+    "A: I ",
+    "didn't have time to eat",
+    " breakfast this morning."
+   ],
+   "point": "time to ～",
+   "alt": ""
+  },
+  {
+   "src": "2022 プレ1",
+   "q": 2,
+   "lines": [
+    "A: Where is my English book?",
+    "B: I think the book {Q}."
+   ],
+   "choices": [
+    "yours",
+    "on",
+    "is",
+    "table",
+    "the"
+   ],
+   "ans": "イ→オ→エ→ウ→ア",
+   "full": [
+    "B: I think the book ",
+    "on the table is yours",
+    "."
+   ],
+   "point": "前置詞句の後置修飾",
+   "alt": ""
+  },
+  {
+   "src": "2022 プレ1",
+   "q": 3,
+   "lines": [
+    "A: I will go {Q} tomorrow.",
+    "B: Really? Can I go with you?"
+   ],
+   "choices": [
+    "if",
+    "sunny",
+    "is",
+    "it",
+    "shopping"
+   ],
+   "ans": "オ→ア→エ→ウ→イ",
+   "full": [
+    "A: I will go ",
+    "shopping if it is sunny",
+    " tomorrow."
+   ],
+   "point": "go ～ing／接続詞 if",
+   "alt": ""
+  },
+  {
+   "src": "2022 プレ2",
+   "q": 1,
+   "lines": [
+    "A: What's this?",
+    "B: This is Japanese food. {Q} Japanese."
+   ],
+   "choices": [
+    "it",
+    "in",
+    "natto",
+    "we",
+    "call"
+   ],
+   "ans": "エ→オ→ア→ウ→イ",
+   "full": [
+    "B: This is Japanese food. ",
+    "We call it natto in",
+    " Japanese."
+   ],
+   "point": "call A B",
+   "alt": ""
+  },
+  {
+   "src": "2022 プレ2",
+   "q": 2,
+   "lines": [
+    "A: Have you read this English book yet?",
+    "B: No. It is {Q} read it."
+   ],
+   "choices": [
+    "me",
+    "not",
+    "to",
+    "for",
+    "easy"
+   ],
+   "ans": "イ→オ→エ→ア→ウ",
+   "full": [
+    "B: No. It is ",
+    "not easy for me to",
+    " read it."
+   ],
+   "point": "It is ～ for 人 to ...",
+   "alt": ""
+  },
+  {
+   "src": "2022 プレ2",
+   "q": 3,
+   "lines": [
+    "A: Where is Kate?",
+    "B: She is in her room. She {Q} three hours."
+   ],
+   "choices": [
+    "studying",
+    "for",
+    "been",
+    "has",
+    "math"
+   ],
+   "ans": "エ→ウ→ア→オ→イ",
+   "full": [
+    "B: She is in her room. She ",
+    "has been studying math for",
+    " three hours."
+   ],
+   "point": "現在完了進行形",
+   "alt": ""
+  },
+  {
+   "src": "2022 プレ3",
+   "q": 1,
+   "lines": [
+    "A: Lisa's pictures are beautiful.",
+    "B: Yes. Well, {Q}, too?"
+   ],
+   "choices": [
+    "painted",
+    "this picture",
+    "her",
+    "by",
+    "is"
+   ],
+   "ans": "オ→イ→ア→エ→ウ",
+   "full": [
+    "B: Yes. Well, ",
+    "is this picture painted by her",
+    ", too?"
+   ],
+   "point": "受け身の疑問文",
+   "alt": ""
+  },
+  {
+   "src": "2022 プレ3",
+   "q": 2,
+   "lines": [
+    "A: I don't {Q} him.",
+    "B: How about singing a song? He likes music."
+   ],
+   "choices": [
+    "for",
+    "do",
+    "know",
+    "to",
+    "what"
+   ],
+   "ans": "ウ→オ→エ→イ→ア",
+   "full": [
+    "A: I don't ",
+    "know what to do for",
+    " him."
+   ],
+   "point": "what to ～",
+   "alt": ""
+  },
+  {
+   "src": "2022 プレ3",
+   "q": 3,
+   "lines": [
+    "A: Please tell {Q}.",
+    "B: I heard he went to his grandmother's house."
+   ],
+   "choices": [
+    "he",
+    "where",
+    "went",
+    "yesterday",
+    "me"
+   ],
+   "ans": "オ→イ→ア→ウ→エ",
+   "full": [
+    "A: Please tell ",
+    "me where he went yesterday",
+    "."
+   ],
+   "point": "間接疑問",
+   "alt": ""
+  },
+  {
+   "src": "2022 プレファイナル",
+   "q": 1,
+   "lines": [
+    "A: Did you go to the station this morning?",
+    "B: Yes. {Q} my brother."
+   ],
+   "choices": [
+    "went",
+    "meet",
+    "there",
+    "to",
+    "I"
+   ],
+   "ans": "オ→ア→ウ→エ→イ",
+   "full": [
+    "B: Yes. ",
+    "I went there to meet",
+    " my brother."
+   ],
+   "point": "不定詞（目的）",
+   "alt": ""
+  },
+  {
+   "src": "2022 プレファイナル",
+   "q": 2,
+   "lines": [
+    "A: He says he {Q} the festival.",
+    "B: Really? I'm glad to hear it."
+   ],
+   "choices": [
+    "me",
+    "let",
+    "to",
+    "will",
+    "go"
+   ],
+   "ans": "エ→イ→ア→オ→ウ",
+   "full": [
+    "A: He says he ",
+    "will let me go to",
+    " the festival."
+   ],
+   "point": "let＋人＋動詞の原形",
+   "alt": ""
+  },
+  {
+   "src": "2022 プレファイナル",
+   "q": 3,
+   "lines": [
+    "A: Are {Q} to visit this summer?",
+    "B: Yes. I want to visit Nagasaki and Fukuoka."
+   ],
+   "choices": [
+    "want",
+    "there",
+    "places",
+    "any",
+    "you"
+   ],
+   "ans": "イ→エ→ウ→オ→ア",
+   "full": [
+    "A: Are ",
+    "there any places you want",
+    " to visit this summer?"
+   ],
+   "point": "there are ～／接触節",
+   "alt": ""
+  },
+  {
+   "src": "2021 県模試7月",
+   "q": 1,
+   "lines": [
+    "A: Which is easier, basketball or soccer?",
+    "B: I think {Q} than playing soccer for me.",
+    "A: Really? Why do you think so?"
+   ],
+   "choices": [
+    "is",
+    "more",
+    "difficult",
+    "playing",
+    "basketball"
+   ],
+   "ans": "エ→オ→ア→イ→ウ",
+   "full": [
+    "B: I think ",
+    "playing basketball is more difficult",
+    " than playing soccer for me."
+   ],
+   "point": "動名詞の主語／比較級 more",
+   "alt": ""
+  },
+  {
+   "src": "2021 県模試7月",
+   "q": 2,
+   "lines": [
+    "A: You have a nice watch.",
+    "B: Thank you. My {Q} for my birthday."
+   ],
+   "choices": [
+    "to",
+    "gave",
+    "father",
+    "me",
+    "it"
+   ],
+   "ans": "ウ→イ→オ→ア→エ",
+   "full": [
+    "B: Thank you. My ",
+    "father gave it to me",
+    " for my birthday."
+   ],
+   "point": "give 物 to 人",
+   "alt": ""
+  },
+  {
+   "src": "2021 県模試7月",
+   "q": 3,
+   "lines": [
+    "A: Ken and I are going to go to see a movie today. Can you come with us?",
+    "B: I really want to go with you, but I can't. I have to help my mother today. So I {Q} that."
+   ],
+   "choices": [
+    "do",
+    "have",
+    "to",
+    "don't",
+    "time"
+   ],
+   "ans": "エ→イ→オ→ウ→ア",
+   "full": [
+    "B: I really want to go with you, but I can't. I have to help my mother today. So I ",
+    "don't have time to do",
+    " that."
+   ],
+   "point": "time to ～",
+   "alt": ""
+  },
+  {
+   "src": "2021 県模試8月",
+   "q": 1,
+   "lines": [
+    "A: Jack, how can I get to Wakaba Station? Please help me.",
+    "B: OK. {Q} Midori Station."
+   ],
+   "choices": [
+    "change",
+    "at",
+    "you",
+    "trains",
+    "must"
+   ],
+   "ans": "ウ→オ→ア→エ→イ",
+   "full": [
+    "B: OK. ",
+    "You must change trains at",
+    " Midori Station."
+   ],
+   "point": "助動詞 must",
+   "alt": ""
+  },
+  {
+   "src": "2021 県模試8月",
+   "q": 2,
+   "lines": [
+    "A: Does {Q}?",
+    "B: Yes, he often sings them in his room."
+   ],
+   "choices": [
+    "songs",
+    "these",
+    "like",
+    "brother",
+    "your"
+   ],
+   "ans": "オ→エ→ウ→イ→ア",
+   "full": [
+    "A: Does ",
+    "your brother like these songs",
+    "?"
+   ],
+   "point": "一般動詞の疑問文（3人称単数）",
+   "alt": ""
+  },
+  {
+   "src": "2021 県模試8月",
+   "q": 3,
+   "lines": [
+    "A: What do you want to be in the future, Mari?",
+    "B: I want to be a nursery school teacher because {Q} children."
+   ],
+   "choices": [
+    "of",
+    "I",
+    "care",
+    "like",
+    "taking"
+   ],
+   "ans": "イ→エ→オ→ウ→ア",
+   "full": [
+    "B: I want to be a nursery school teacher because ",
+    "I like taking care of",
+    " children."
+   ],
+   "point": "take care of ～／動名詞",
+   "alt": ""
+  },
+  {
+   "src": "2021 県模試12月",
+   "q": 1,
+   "lines": [
+    "A: What's your dream?",
+    "B: I want {Q} in Europe."
+   ],
+   "choices": [
+    "who",
+    "to",
+    "a soccer player",
+    "be",
+    "plays"
+   ],
+   "ans": "イ→エ→ウ→ア→オ",
+   "full": [
+    "B: I want ",
+    "to be a soccer player who plays",
+    " in Europe."
+   ],
+   "point": "関係代名詞 who（主格）",
+   "alt": ""
+  },
+  {
+   "src": "2021 県模試12月",
+   "q": 2,
+   "lines": [
+    "A: {Q}?",
+    "B: I like pizza. It's my favorite food."
+   ],
+   "choices": [
+    "you",
+    "food",
+    "do",
+    "like",
+    "what"
+   ],
+   "ans": "オ→イ→ウ→ア→エ",
+   "full": [
+    "A: ",
+    "What food do you like",
+    "?"
+   ],
+   "point": "What ＋名詞 ～?",
+   "alt": ""
+  },
+  {
+   "src": "2021 県模試12月",
+   "q": 3,
+   "lines": [
+    "A: Is she a famous tennis player?",
+    "B: Yes, she is. She {Q}."
+   ],
+   "choices": [
+    "many",
+    "is",
+    "people",
+    "loved",
+    "by"
+   ],
+   "ans": "イ→エ→オ→ア→ウ",
+   "full": [
+    "B: Yes, she is. She ",
+    "is loved by many people",
+    "."
+   ],
+   "point": "受け身",
+   "alt": ""
+  },
+  {
+   "src": "2021 県模試1月",
+   "q": 1,
+   "lines": [
+    "A: Can you {Q} over there?",
+    "B: Yes, I can. Is he your friend?",
+    "A: Yes. He is Mike from New York."
+   ],
+   "choices": [
+    "the boy",
+    "the",
+    "see",
+    "playing",
+    "piano"
+   ],
+   "ans": "ウ→ア→エ→イ→オ",
+   "full": [
+    "A: Can you ",
+    "see the boy playing the piano",
+    " over there?"
+   ],
+   "point": "現在分詞の後置修飾",
+   "alt": ""
+  },
+  {
+   "src": "2021 県模試1月",
+   "q": 2,
+   "lines": [
+    "A: I'm looking for {Q} of my dog.",
+    "B: Why?",
+    "A: I'm going to travel this weekend."
+   ],
+   "choices": [
+    "who",
+    "a person",
+    "take",
+    "care",
+    "can"
+   ],
+   "ans": "イ→ア→オ→ウ→エ",
+   "full": [
+    "A: I'm looking for ",
+    "a person who can take care",
+    " of my dog."
+   ],
+   "point": "関係代名詞 who（主格）",
+   "alt": ""
+  },
+  {
+   "src": "2021 県模試1月",
+   "q": 3,
+   "lines": [
+    "A: Where are you going?",
+    "B: I'm going to Canada to study at a high school.",
+    "A: That's wonderful. Studying abroad will give {Q} your English better."
+   ],
+   "choices": [
+    "to",
+    "chances",
+    "make",
+    "you",
+    "many"
+   ],
+   "ans": "エ→オ→イ→ア→ウ",
+   "full": [
+    "A: That's wonderful. Studying abroad will give ",
+    "you many chances to make",
+    " your English better."
+   ],
+   "point": "give＋人＋物／不定詞",
+   "alt": ""
+  },
+  {
+   "src": "2021 県模試2月",
+   "q": 1,
+   "lines": [
+    "A: Mr. Brown, I hear you have been to many countries. What is your favorite country?",
+    "B: Well, {Q} is Japan."
+   ],
+   "choices": [
+    "visited",
+    "the best",
+    "I",
+    "country",
+    "have"
+   ],
+   "ans": "イ→エ→ウ→オ→ア",
+   "full": [
+    "B: Well, ",
+    "the best country I have visited",
+    " is Japan."
+   ],
+   "point": "接触節／現在完了（経験）",
+   "alt": ""
+  },
+  {
+   "src": "2021 県模試2月",
+   "q": 2,
+   "lines": [
+    "A: Hello. My name is Hiroshi, and I {Q} friends.",
+    "B: Hi, Hiro. I'm Ben. Welcome to our school."
+   ],
+   "choices": [
+    "by",
+    "called",
+    "my",
+    "am",
+    "Hiro"
+   ],
+   "ans": "エ→イ→オ→ア→ウ",
+   "full": [
+    "A: Hello. My name is Hiroshi, and I ",
+    "am called Hiro by my",
+    " friends."
+   ],
+   "point": "受け身 be called",
+   "alt": ""
+  },
+  {
+   "src": "2021 県模試2月",
+   "q": 3,
+   "lines": [
+    "A: Ken, do {Q} shogi?",
+    "B: Yes, I do. I'll show you, Mike."
+   ],
+   "choices": [
+    "you",
+    "play",
+    "to",
+    "know",
+    "how"
+   ],
+   "ans": "ア→エ→オ→ウ→イ",
+   "full": [
+    "A: Ken, do ",
+    "you know how to play",
+    " shogi?"
+   ],
+   "point": "how to ～",
+   "alt": ""
+  },
+  {
+   "src": "2021 プレ1",
+   "q": 1,
+   "lines": [
+    "A: Mom, I want to invite my friends to our home next Wednesday.",
+    "B: OK. {Q}?",
+    "A: Five."
+   ],
+   "choices": [
+    "people",
+    "will",
+    "many",
+    "come",
+    "how"
+   ],
+   "ans": "オ→ウ→ア→イ→エ",
+   "full": [
+    "B: OK. ",
+    "How many people will come",
+    "?"
+   ],
+   "point": "How many ～",
+   "alt": ""
+  },
+  {
+   "src": "2021 プレ1",
+   "q": 2,
+   "lines": [
+    "A: Are you busy this afternoon?",
+    "B: Yes. I {Q} my homework."
+   ],
+   "choices": [
+    "read",
+    "must",
+    "books",
+    "for",
+    "some"
+   ],
+   "ans": "イ→ア→オ→ウ→エ",
+   "full": [
+    "B: Yes. I ",
+    "must read some books for",
+    " my homework."
+   ],
+   "point": "助動詞 must",
+   "alt": ""
+  },
+  {
+   "src": "2021 プレ1",
+   "q": 3,
+   "lines": [
+    "A: What's in the box?",
+    "B: {Q} in it."
+   ],
+   "choices": [
+    "some",
+    "CDs",
+    "there",
+    "are",
+    "old"
+   ],
+   "ans": "ウ→エ→ア→オ→イ",
+   "full": [
+    "B: ",
+    "There are some old CDs",
+    " in it."
+   ],
+   "point": "There are ～",
+   "alt": ""
+  },
+  {
+   "src": "2021 プレ2",
+   "q": 1,
+   "lines": [
+    "A: Do you know that boy?",
+    "B: You mean the {Q} over there, right?",
+    "A: Yes."
+   ],
+   "choices": [
+    "playing",
+    "boy",
+    "who",
+    "tennis",
+    "is"
+   ],
+   "ans": "イ→ウ→オ→ア→エ",
+   "full": [
+    "B: You mean the ",
+    "boy who is playing tennis",
+    " over there, right?"
+   ],
+   "point": "関係代名詞 who（主格）",
+   "alt": ""
+  },
+  {
+   "src": "2021 プレ2",
+   "q": 2,
+   "lines": [
+    "A: Is {Q} a different country?",
+    "B: Yes, it is. You can learn a lot of things."
+   ],
+   "choices": [
+    "interesting",
+    "to",
+    "live",
+    "it",
+    "in"
+   ],
+   "ans": "エ→ア→イ→ウ→オ",
+   "full": [
+    "A: Is ",
+    "it interesting to live in",
+    " a different country?"
+   ],
+   "point": "It is ～ to ...",
+   "alt": ""
+  },
+  {
+   "src": "2021 プレ2",
+   "q": 3,
+   "lines": [
+    "A: What are you doing?",
+    "B: I'm listening to music. {Q}."
+   ],
+   "choices": [
+    "makes",
+    "happy",
+    "me",
+    "this",
+    "song"
+   ],
+   "ans": "エ→オ→ア→ウ→イ",
+   "full": [
+    "B: I'm listening to music. ",
+    "This song makes me happy",
+    "."
+   ],
+   "point": "make＋人＋形容詞",
+   "alt": ""
+  },
+  {
+   "src": "2021 プレ3",
+   "q": 1,
+   "lines": [
+    "A: {Q} the box?",
+    "B: Sure. It looks heavy."
+   ],
+   "choices": [
+    "you",
+    "me",
+    "can",
+    "help",
+    "carry"
+   ],
+   "ans": "ウ→ア→エ→イ→オ",
+   "full": [
+    "A: ",
+    "Can you help me carry",
+    " the box?"
+   ],
+   "point": "help＋人＋動詞の原形",
+   "alt": ""
+  },
+  {
+   "src": "2021 プレ3",
+   "q": 2,
+   "lines": [
+    "A: Is this the {Q}?",
+    "B: Yes. It's really interesting.",
+    "A: I want to borrow it after you finish reading it."
+   ],
+   "choices": [
+    "which",
+    "book",
+    "yesterday",
+    "you",
+    "bought"
+   ],
+   "ans": "イ→ア→エ→オ→ウ",
+   "full": [
+    "A: Is this the ",
+    "book which you bought yesterday",
+    "?"
+   ],
+   "point": "関係代名詞 which（目的格）",
+   "alt": ""
+  },
+  {
+   "src": "2021 プレ3",
+   "q": 3,
+   "lines": [
+    "A: {Q} your country?",
+    "B: It's English."
+   ],
+   "choices": [
+    "the",
+    "is",
+    "language",
+    "spoken in",
+    "what"
+   ],
+   "ans": "オ→イ→ア→ウ→エ",
+   "full": [
+    "A: ",
+    "What is the language spoken in",
+    " your country?"
+   ],
+   "point": "過去分詞の後置修飾",
+   "alt": ""
+  },
+  {
+   "src": "2021 プレファイナル",
+   "q": 1,
+   "lines": [
+    "A: Tell me {Q}.",
+    "B: In front of the gym."
+   ],
+   "choices": [
+    "this",
+    "you",
+    "where",
+    "found",
+    "key"
+   ],
+   "ans": "ウ→イ→エ→ア→オ",
+   "full": [
+    "A: Tell me ",
+    "where you found this key",
+    "."
+   ],
+   "point": "間接疑問",
+   "alt": ""
+  },
+  {
+   "src": "2021 プレファイナル",
+   "q": 2,
+   "lines": [
+    "A: What are you writing?",
+    "B: I'm writing the {Q}."
+   ],
+   "choices": [
+    "story",
+    "which",
+    "me",
+    "told",
+    "you"
+   ],
+   "ans": "ア→イ→オ→エ→ウ",
+   "full": [
+    "B: I'm writing the ",
+    "story which you told me",
+    "."
+   ],
+   "point": "関係代名詞 which（目的格）",
+   "alt": ""
+  },
+  {
+   "src": "2021 プレファイナル",
+   "q": 3,
+   "lines": [
+    "A: You are very tall!",
+    "B: Thank you. But {Q} as my father. He is 195 centimeters tall."
+   ],
+   "choices": [
+    "not",
+    "am",
+    "tall",
+    "I",
+    "as"
+   ],
+   "ans": "エ→イ→ア→オ→ウ",
+   "full": [
+    "B: Thank you. But ",
+    "I am not as tall",
+    " as my father. He is 195 centimeters tall."
+   ],
+   "point": "not as ～ as",
+   "alt": ""
+  },
+  {
+   "src": "2020 県模試7月",
+   "q": 1,
+   "lines": [
+    "A: Let's go to see a movie together.",
+    "B: Sure. How about tomorrow morning?",
+    "A: I {Q} tomorrow morning. Will you be free tomorrow afternoon?"
+   ],
+   "choices": [
+    "have",
+    "mother",
+    "to",
+    "help",
+    "my"
+   ],
+   "ans": "ア→ウ→エ→オ→イ",
+   "full": [
+    "A: I ",
+    "have to help my mother",
+    " tomorrow morning. Will you be free tomorrow afternoon?"
+   ],
+   "point": "have to ～",
+   "alt": ""
+  },
+  {
+   "src": "2020 県模試7月",
+   "q": 2,
+   "lines": [
+    "A: This station has many pictures of trains!",
+    "B: In July, they show pictures to tell a history of this station.",
+    "A: Look at this one with children and a train! I think {Q} of all."
+   ],
+   "choices": [
+    "is",
+    "picture",
+    "the",
+    "oldest",
+    "it"
+   ],
+   "ans": "オ→ア→ウ→エ→イ",
+   "full": [
+    "A: Look at this one with children and a train! I think ",
+    "it is the oldest picture",
+    " of all."
+   ],
+   "point": "最上級 the ～est of",
+   "alt": ""
+  },
+  {
+   "src": "2020 県模試7月",
+   "q": 3,
+   "lines": [
+    "A: Mom, I'm home!",
+    "B: Hi, Ryo. How was your school today?",
+    "A: It was O.K. I'm very hungry, Mom. Can you {Q}?"
+   ],
+   "choices": [
+    "eat",
+    "me",
+    "give",
+    "to",
+    "something"
+   ],
+   "ans": "ウ→イ→オ→エ→ア",
+   "full": [
+    "A: It was O.K. I'm very hungry, Mom. Can you ",
+    "give me something to eat",
+    "?"
+   ],
+   "point": "give＋人＋物／something to ～",
+   "alt": ""
+  },
+  {
+   "src": "2020 県模試8月",
+   "q": 1,
+   "lines": [
+    "A: What are you going to do during the summer vacation?",
+    "B: I'm going to stay in Hokkaido with my family for three days.",
+    "A: Wow! {Q}?"
+   ],
+   "choices": [
+    "it",
+    "is",
+    "first",
+    "your",
+    "time"
+   ],
+   "ans": "イ→ア→エ→ウ→オ",
+   "full": [
+    "A: Wow! ",
+    "Is it your first time",
+    "?"
+   ],
+   "point": "be動詞の疑問文",
+   "alt": ""
+  },
+  {
+   "src": "2020 県模試8月",
+   "q": 2,
+   "lines": [
+    "A: Can I talk to Mr. Brown?",
+    "B: He looks busy, so I don't think {Q} to you now."
+   ],
+   "choices": [
+    "listen",
+    "to",
+    "has",
+    "he",
+    "time"
+   ],
+   "ans": "エ→ウ→オ→イ→ア",
+   "full": [
+    "B: He looks busy, so I don't think ",
+    "he has time to listen",
+    " to you now."
+   ],
+   "point": "time to ～",
+   "alt": ""
+  },
+  {
+   "src": "2020 県模試8月",
+   "q": 3,
+   "lines": [
+    "A: Mr. Yamada's speech was very good.",
+    "B: What did he say in his speech?",
+    "A: He said, \"{Q} people.\""
+   ],
+   "choices": [
+    "to",
+    "kind",
+    "other",
+    "be",
+    "please"
+   ],
+   "ans": "オ→エ→イ→ア→ウ",
+   "full": [
+    "A: He said, \"",
+    "Please be kind to other",
+    " people.\""
+   ],
+   "point": "命令文 Please be ～",
+   "alt": ""
+  },
+  {
+   "src": "2020 県模試12月",
+   "q": 1,
+   "lines": [
+    "A: My sister is visiting her friend in Kyoto now.",
+    "B: Oh, {Q} been there?",
+    "A: I'm not sure. Maybe a few times."
+   ],
+   "choices": [
+    "times",
+    "how",
+    "she",
+    "has",
+    "many"
+   ],
+   "ans": "イ→オ→ア→エ→ウ",
+   "full": [
+    "B: Oh, ",
+    "how many times has she",
+    " been there?"
+   ],
+   "point": "How many times ～／現在完了（経験）",
+   "alt": ""
+  },
+  {
+   "src": "2020 県模試12月",
+   "q": 2,
+   "lines": [
+    "A: Is this CD good for practicing English, Mr. Brown?",
+    "B: Yes! You may feel they speak too fast, but {Q} it every day."
+   ],
+   "choices": [
+    "it's",
+    "to",
+    "to",
+    "important",
+    "listen"
+   ],
+   "ans": "ア→エ→イ→オ→ウ",
+   "full": [
+    "B: Yes! You may feel they speak too fast, but ",
+    "it's important to listen to",
+    " it every day."
+   ],
+   "point": "It is ～ to ...",
+   "alt": "イとウは入れかえても正解"
+  },
+  {
+   "src": "2020 県模試12月",
+   "q": 3,
+   "lines": [
+    "A: I didn't like math when I was in the seventh grade. But the math teacher helped me a lot.",
+    "B: Really? I didn't know that.",
+    "A: Now I think it is the {Q}."
+   ],
+   "choices": [
+    "most",
+    "of",
+    "interesting",
+    "all",
+    "subject"
+   ],
+   "ans": "ア→ウ→オ→イ→エ",
+   "full": [
+    "A: Now I think it is the ",
+    "most interesting subject of all",
+    "."
+   ],
+   "point": "最上級 the most ～ of all",
+   "alt": ""
+  },
+  {
+   "src": "2020 県模試1月",
+   "q": 1,
+   "lines": [
+    "A: Wow! It's a beautiful picture of Mt. Fuji!",
+    "B: Thank you. The picture {Q} month."
+   ],
+   "choices": [
+    "last",
+    "by",
+    "was",
+    "taken",
+    "my brother"
+   ],
+   "ans": "ウ→エ→イ→オ→ア",
+   "full": [
+    "B: Thank you. The picture ",
+    "was taken by my brother last",
+    " month."
+   ],
+   "point": "受け身",
+   "alt": ""
+  },
+  {
+   "src": "2020 県模試1月",
+   "q": 2,
+   "lines": [
+    "A: How was your new English class?",
+    "B: It {Q} understand everything, but I enjoyed it."
+   ],
+   "choices": [
+    "for",
+    "to",
+    "hard",
+    "me",
+    "was"
+   ],
+   "ans": "オ→ウ→ア→エ→イ",
+   "full": [
+    "B: It ",
+    "was hard for me to",
+    " understand everything, but I enjoyed it."
+   ],
+   "point": "It is ～ for 人 to ...",
+   "alt": ""
+  },
+  {
+   "src": "2020 県模試1月",
+   "q": 3,
+   "lines": [
+    "A: Today, you can watch tennis matches.",
+    "B: Who {Q} Ms. Yamada?"
+   ],
+   "choices": [
+    "tennis",
+    "with",
+    "playing",
+    "is",
+    "the girl"
+   ],
+   "ans": "エ→オ→ウ→ア→イ",
+   "full": [
+    "B: Who ",
+    "is the girl playing tennis with",
+    " Ms. Yamada?"
+   ],
+   "point": "現在分詞の後置修飾",
+   "alt": ""
+  },
+  {
+   "src": "2020 県模試2月",
+   "q": 1,
+   "lines": [
+    "A: Sam, you'll have your first baseball game this afternoon.",
+    "B: Yes. Last night, I was {Q} sleep well."
+   ],
+   "choices": [
+    "that",
+    "excited",
+    "could not",
+    "so",
+    "I"
+   ],
+   "ans": "エ→イ→ア→オ→ウ",
+   "full": [
+    "B: Yes. Last night, I was ",
+    "so excited that I could not",
+    " sleep well."
+   ],
+   "point": "so ～ that ...",
+   "alt": ""
+  },
+  {
+   "src": "2020 県模試2月",
+   "q": 2,
+   "lines": [
+    "A: I hear the museum is very big and has many interesting things to see.",
+    "B: Yes! You will need more than two days to see all of them.",
+    "A: But I only have one day. Can you {Q} there?"
+   ],
+   "choices": [
+    "tell",
+    "to",
+    "the things",
+    "see",
+    "me"
+   ],
+   "ans": "ア→オ→ウ→イ→エ",
+   "full": [
+    "A: But I only have one day. Can you ",
+    "tell me the things to see",
+    " there?"
+   ],
+   "point": "tell＋人＋物／不定詞 形容詞的用法",
+   "alt": ""
+  },
+  {
+   "src": "2020 県模試2月",
+   "q": 3,
+   "lines": [
+    "A: I read a book about clean energy yesterday.",
+    "B: Did you find anything interesting?",
+    "A: Yes. I learned {Q} important than before."
+   ],
+   "choices": [
+    "using",
+    "more",
+    "is",
+    "it",
+    "becoming"
+   ],
+   "ans": "ア→エ→ウ→オ→イ",
+   "full": [
+    "A: Yes. I learned ",
+    "using it is becoming more",
+    " important than before."
+   ],
+   "point": "動名詞の主語／比較級 more",
+   "alt": ""
+  },
+  {
+   "src": "2020 プレ1",
+   "q": 1,
+   "lines": [
+    "A: Hi, Mike. This is Jim. I'm sorry I didn't answer your phone.",
+    "B: Jim, {Q} I called you?"
+   ],
+   "choices": [
+    "you",
+    "when",
+    "were",
+    "what",
+    "doing"
+   ],
+   "ans": "エ→ウ→ア→オ→イ",
+   "full": [
+    "B: Jim, ",
+    "what were you doing when",
+    " I called you?"
+   ],
+   "point": "過去進行形の疑問文",
+   "alt": ""
+  },
+  {
+   "src": "2020 プレ1",
+   "q": 2,
+   "lines": [
+    "A: Mom, I'm very hungry.",
+    "B: I'll make lunch for you. Ben, can you {Q}? I think they are also hungry."
+   ],
+   "choices": [
+    "something",
+    "our dogs",
+    "eat",
+    "to",
+    "give"
+   ],
+   "ans": "オ→イ→ア→エ→ウ",
+   "full": [
+    "B: I'll make lunch for you. Ben, can you ",
+    "give our dogs something to eat",
+    "? I think they are also hungry."
+   ],
+   "point": "give＋人＋物／something to ～",
+   "alt": ""
+  },
+  {
+   "src": "2020 プレ1",
+   "q": 3,
+   "lines": [
+    "A: I'm thinking about becoming a member of the science club or the music club.",
+    "B: That's a good idea.",
+    "A: But I can't choose one. {Q} club?"
+   ],
+   "choices": [
+    "popular",
+    "a",
+    "which",
+    "more",
+    "is"
+   ],
+   "ans": "ウ→オ→イ→エ→ア",
+   "full": [
+    "A: But I can't choose one. ",
+    "Which is a more popular",
+    " club?"
+   ],
+   "point": "比較級 more",
+   "alt": ""
+  },
+  {
+   "src": "2020 プレ2",
+   "q": 1,
+   "lines": [
+    "A: Do you think {Q} in another country?",
+    "B: Yes, I do. Are you interested in it?"
+   ],
+   "choices": [
+    "is",
+    "to",
+    "work",
+    "it",
+    "hard"
+   ],
+   "ans": "エ→ア→オ→イ→ウ",
+   "full": [
+    "A: Do you think ",
+    "it is hard to work",
+    " in another country?"
+   ],
+   "point": "It is ～ to ...",
+   "alt": ""
+  },
+  {
+   "src": "2020 プレ2",
+   "q": 2,
+   "lines": [
+    "A: I hear you are going to visit Hokkaido on your school trip next year.",
+    "B: That's right. {Q} Hokkaido?"
+   ],
+   "choices": [
+    "ever",
+    "have",
+    "been",
+    "you",
+    "to"
+   ],
+   "ans": "イ→エ→ア→ウ→オ",
+   "full": [
+    "B: That's right. ",
+    "Have you ever been to",
+    " Hokkaido?"
+   ],
+   "point": "現在完了（経験）",
+   "alt": ""
+  },
+  {
+   "src": "2020 プレ2",
+   "q": 3,
+   "lines": [
+    "A: What are you going to give Takuma for his birthday?",
+    "B: This video game.",
+    "A: Wow, it's very popular, right? He will {Q}."
+   ],
+   "choices": [
+    "be",
+    "the present",
+    "glad",
+    "to",
+    "get"
+   ],
+   "ans": "ア→ウ→エ→オ→イ",
+   "full": [
+    "A: Wow, it's very popular, right? He will ",
+    "be glad to get the present",
+    "."
+   ],
+   "point": "感情の原因の不定詞",
+   "alt": ""
+  },
+  {
+   "src": "2020 プレ3",
+   "q": 1,
+   "lines": [
+    "A: Kenji, is Emily here?",
+    "B: No, she isn't. I think she is studying in the library now.",
+    "A: Oh, really? Mr. Evans {Q} to her."
+   ],
+   "choices": [
+    "to",
+    "pass",
+    "asked",
+    "this notebook",
+    "me"
+   ],
+   "ans": "ウ→オ→ア→イ→エ",
+   "full": [
+    "A: Oh, really? Mr. Evans ",
+    "asked me to pass this notebook",
+    " to her."
+   ],
+   "point": "ask＋人＋to ～",
+   "alt": ""
+  },
+  {
+   "src": "2020 プレ3",
+   "q": 2,
+   "lines": [
+    "A: Would you like some more tea?",
+    "B: Yes, please. {Q}."
+   ],
+   "choices": [
+    "is",
+    "the cake",
+    "by your mother",
+    "delicious",
+    "made"
+   ],
+   "ans": "イ→オ→ウ→ア→エ",
+   "full": [
+    "B: Yes, please. ",
+    "The cake made by your mother is delicious",
+    "."
+   ],
+   "point": "過去分詞の後置修飾",
+   "alt": ""
+  },
+  {
+   "src": "2020 プレ3",
+   "q": 3,
+   "lines": [
+    "A: Hi, Jack. What are you doing here?",
+    "B: Hi, Kaito. We are talking about {Q} our school trip."
+   ],
+   "choices": [
+    "go",
+    "on",
+    "we",
+    "where",
+    "should"
+   ],
+   "ans": "エ→ウ→オ→ア→イ",
+   "full": [
+    "B: Hi, Kaito. We are talking about ",
+    "where we should go on",
+    " our school trip."
+   ],
+   "point": "間接疑問",
+   "alt": ""
+  },
+  {
+   "src": "2020 プレファイナル",
+   "q": 1,
+   "lines": [
+    "A: You have a lot of CDs of this singer. Do you like him?",
+    "B: Yes. {Q}."
+   ],
+   "choices": [
+    "happy",
+    "songs",
+    "me",
+    "his",
+    "make"
+   ],
+   "ans": "エ→イ→オ→ウ→ア",
+   "full": [
+    "B: Yes. ",
+    "His songs make me happy",
+    "."
+   ],
+   "point": "make＋人＋形容詞",
+   "alt": ""
+  },
+  {
+   "src": "2020 プレファイナル",
+   "q": 2,
+   "lines": [
+    "A: Where are you going?",
+    "B: Well, I want to go to Asahi Museum, but I don't know {Q} to go there."
+   ],
+   "choices": [
+    "should",
+    "which",
+    "bus",
+    "take",
+    "I"
+   ],
+   "ans": "イ→ウ→オ→ア→エ",
+   "full": [
+    "B: Well, I want to go to Asahi Museum, but I don't know ",
+    "which bus I should take",
+    " to go there."
+   ],
+   "point": "間接疑問",
+   "alt": ""
+  },
+  {
+   "src": "2020 プレファイナル",
+   "q": 3,
+   "lines": [
+    "A: Are you busy now?",
+    "B: No, I'm not. Do you need help?",
+    "A: Yes. I {Q} with my English homework."
+   ],
+   "choices": [
+    "to",
+    "help",
+    "want",
+    "me",
+    "you"
+   ],
+   "ans": "ウ→オ→ア→イ→エ",
+   "full": [
+    "A: Yes. I ",
+    "want you to help me",
+    " with my English homework."
+   ],
+   "point": "want＋人＋to ～",
+   "alt": ""
+  }
+ ],
+ "tekigo": [
+  {
+   "kind": "B",
+   "src": "2025 県模試7月",
+   "lines": [
+    "Mary: What do you do on Saturdays?",
+    "Akira: I practice the piano at my piano teacher's house in Momiji-cho.",
+    "Mary: Oh, ( ① ) do you go there?",
+    "Akira: I walk there. I'll have a concert soon, so I ( ② ) to practice hard now.",
+    "Mary: I see. I ( ③ ) you enjoy the concert.",
+    "Akira: Thank you."
+   ],
+   "choices": [
+    "have",
+    "why",
+    "going",
+    "bring",
+    "hope",
+    "how"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "カ",
+     "word": "how",
+     "full": [
+      "Mary: Oh, ",
+      "how",
+      " do you go there?"
+     ],
+     "point": "疑問詞 how（方法）"
+    },
+    {
+     "m": "②",
+     "ans": "ア",
+     "word": "have",
+     "full": [
+      "Akira: I walk there. I'll have a concert soon, so I ",
+      "have",
+      " to practice hard now."
+     ],
+     "point": "have to ～"
+    },
+    {
+     "m": "③",
+     "ans": "オ",
+     "word": "hope",
+     "full": [
+      "Mary: I see. I ",
+      "hope",
+      " you enjoy the concert."
+     ],
+     "point": "I hope ～"
+    }
+   ]
+  },
+  {
+   "kind": "A",
+   "src": "2025 県模試8月",
+   "q": 1,
+   "lines": [
+    "A: You have dogs, right? How ( ) dogs do you have?",
+    "B: I have three. They are all one year old."
+   ],
+   "choices": [
+    "many",
+    "much",
+    "old",
+    "number"
+   ],
+   "ans": "ア",
+   "word": "many",
+   "full": [
+    "A: You have dogs, right? How ",
+    "many",
+    " dogs do you have?"
+   ],
+   "point": "How many ＋複数名詞"
+  },
+  {
+   "kind": "A",
+   "src": "2025 県模試8月",
+   "q": 2,
+   "lines": [
+    "A: Will you be busy tomorrow?",
+    "B: Yes. I'll study with Ken in the morning, so I have to go to school ( )."
+   ],
+   "choices": [
+    "finally",
+    "outside",
+    "early",
+    "exactly"
+   ],
+   "ans": "ウ",
+   "word": "early",
+   "full": [
+    "B: Yes. I'll study with Ken in the morning, so I have to go to school ",
+    "early",
+    "."
+   ],
+   "point": "副詞（語い）"
+  },
+  {
+   "kind": "A",
+   "src": "2025 県模試8月",
+   "q": 3,
+   "lines": [
+    "A: Excuse me. Do you know Tanaka Sports Shop?",
+    "B: Yes, I do. It's ( ) the hospital and the park."
+   ],
+   "choices": [
+    "among",
+    "between",
+    "into",
+    "over"
+   ],
+   "ans": "イ",
+   "word": "between",
+   "full": [
+    "B: Yes, I do. It's ",
+    "between",
+    " the hospital and the park."
+   ],
+   "point": "between A and B"
+  },
+  {
+   "kind": "A",
+   "src": "2025 県模試12月",
+   "q": 1,
+   "lines": [
+    "A: What sport do you like?",
+    "B: Baseball. It's the most popular sport ( ) my country."
+   ],
+   "choices": [
+    "of",
+    "with",
+    "among",
+    "in"
+   ],
+   "ans": "エ",
+   "word": "in",
+   "full": [
+    "B: Baseball. It's the most popular sport ",
+    "in",
+    " my country."
+   ],
+   "point": "最上級＋in（場所・範囲）"
+  },
+  {
+   "kind": "A",
+   "src": "2025 県模試12月",
+   "q": 2,
+   "lines": [
+    "A: Do you like this song?",
+    "B: Yes. It always ( ) me happy."
+   ],
+   "choices": [
+    "feels",
+    "has",
+    "makes",
+    "takes"
+   ],
+   "ans": "ウ",
+   "word": "makes",
+   "full": [
+    "B: Yes. It always ",
+    "makes",
+    " me happy."
+   ],
+   "point": "make＋人＋形容詞"
+  },
+  {
+   "kind": "A",
+   "src": "2025 県模試12月",
+   "q": 3,
+   "lines": [
+    "A: Is this book ( ) by many young people?",
+    "B: Yes. It's a story about a girl and her dog."
+   ],
+   "choices": [
+    "read",
+    "reads",
+    "reading",
+    "to read"
+   ],
+   "ans": "ア",
+   "word": "read",
+   "full": [
+    "A: Is this book ",
+    "read",
+    " by many young people?"
+   ],
+   "point": "受け身（過去分詞）"
+  },
+  {
+   "kind": "A",
+   "src": "2025 プレ1",
+   "q": 1,
+   "lines": [
+    "A: What are your plans for tomorrow?",
+    "B: I will visit the zoo ( ) it is sunny."
+   ],
+   "choices": [
+    "but",
+    "or",
+    "that",
+    "if"
+   ],
+   "ans": "エ",
+   "word": "if",
+   "full": [
+    "B: I will visit the zoo ",
+    "if",
+    " it is sunny."
+   ],
+   "point": "接続詞 if"
+  },
+  {
+   "kind": "A",
+   "src": "2025 プレ1",
+   "q": 2,
+   "lines": [
+    "A: Hi, Emily. ( ) are you going?",
+    "B: I'm going to the library."
+   ],
+   "choices": [
+    "What",
+    "Where",
+    "How",
+    "Why"
+   ],
+   "ans": "イ",
+   "word": "Where",
+   "full": [
+    "A: Hi, Emily. ",
+    "Where",
+    " are you going?"
+   ],
+   "point": "疑問詞 where"
+  },
+  {
+   "kind": "A",
+   "src": "2025 プレ1",
+   "q": 3,
+   "lines": [
+    "A: This desk is too ( ). I can't carry it.",
+    "B: Oh, I can help you."
+   ],
+   "choices": [
+    "old",
+    "heavy",
+    "expensive",
+    "popular"
+   ],
+   "ans": "イ",
+   "word": "heavy",
+   "full": [
+    "A: This desk is too ",
+    "heavy",
+    ". I can't carry it."
+   ],
+   "point": "形容詞（語い）"
+  },
+  {
+   "kind": "A",
+   "src": "2025 プレ2",
+   "q": 1,
+   "lines": [
+    "A: ( ) are these balls?",
+    "B: I don't know. Let's ask him."
+   ],
+   "choices": [
+    "Who",
+    "Whose",
+    "Which",
+    "When"
+   ],
+   "ans": "イ",
+   "word": "Whose",
+   "full": [
+    "A: ",
+    "Whose",
+    " are these balls?"
+   ],
+   "point": "疑問詞 whose"
+  },
+  {
+   "kind": "A",
+   "src": "2025 プレ2",
+   "q": 2,
+   "lines": [
+    "A: Hello. This is John speaking. May I speak to Tom?",
+    "B: I'm sorry, but he is out now. Shall I take a ( )?"
+   ],
+   "choices": [
+    "message",
+    "phone",
+    "speech",
+    "letter"
+   ],
+   "ans": "ア",
+   "word": "message",
+   "full": [
+    "B: I'm sorry, but he is out now. Shall I take a ",
+    "message",
+    "?"
+   ],
+   "point": "電話の表現"
+  },
+  {
+   "kind": "A",
+   "src": "2025 プレ2",
+   "q": 3,
+   "lines": [
+    "A: Have you ( ) your homework yet?",
+    "B: Not yet. I will do that this afternoon."
+   ],
+   "choices": [
+    "do",
+    "did",
+    "doing",
+    "done"
+   ],
+   "ans": "エ",
+   "word": "done",
+   "full": [
+    "A: Have you ",
+    "done",
+    " your homework yet?"
+   ],
+   "point": "現在完了（完了）"
+  },
+  {
+   "kind": "B",
+   "src": "2024 県模試7月",
+   "lines": [
+    "A: You often go to Ms. Brown's house. ( ① ) do you visit her house?",
+    "B: To help her. I talk with her, too. It's a lot of ( ② ).",
+    "A: I see. You have a good time with her.",
+    "B: Yes. I'll go to a new park with her next Sunday, and we'll see flowers there.",
+    "A: Oh, ( ③ ) is the park?",
+    "B: It's in Kita City."
+   ],
+   "choices": [
+    "fun",
+    "fan",
+    "where",
+    "which",
+    "what",
+    "why"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "カ",
+     "word": "why",
+     "full": [
+      "A: You often go to Ms. Brown's house. ",
+      "Why",
+      " do you visit her house?"
+     ],
+     "point": "疑問詞 why"
+    },
+    {
+     "m": "②",
+     "ans": "ア",
+     "word": "fun",
+     "full": [
+      "B: To help her. I talk with her, too. It's a lot of ",
+      "fun",
+      "."
+     ],
+     "point": "a lot of fun"
+    },
+    {
+     "m": "③",
+     "ans": "ウ",
+     "word": "where",
+     "full": [
+      "A: Oh, ",
+      "where",
+      " is the park?"
+     ],
+     "point": "疑問詞 where"
+    }
+   ]
+  },
+  {
+   "kind": "B",
+   "src": "2024 県模試8月",
+   "lines": [
+    "David: What did you do during the summer vacation?",
+    "Ayumi: I stayed at my grandfather's house. I often ( ① ) to the river with him.",
+    "David: Did you swim in the river?",
+    "Ayumi: No. We ( ② ) not swim there.",
+    "David: I see. Did you catch fish there?",
+    "Ayumi: Yes. I caught ( ③ ) twenty fish.",
+    "David: Really? That's great."
+   ],
+   "choices": [
+    "must",
+    "have",
+    "along",
+    "over",
+    "went",
+    "going"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "オ",
+     "word": "went",
+     "full": [
+      "Ayumi: I stayed at my grandfather's house. I often ",
+      "went",
+      " to the river with him."
+     ],
+     "point": "過去形 went"
+    },
+    {
+     "m": "②",
+     "ans": "ア",
+     "word": "must",
+     "full": [
+      "Ayumi: No. We ",
+      "must",
+      " not swim there."
+     ],
+     "point": "must not（禁止）"
+    },
+    {
+     "m": "③",
+     "ans": "エ",
+     "word": "over",
+     "full": [
+      "Ayumi: Yes. I caught ",
+      "over",
+      " twenty fish."
+     ],
+     "point": "over ～（～以上）"
+    }
+   ]
+  },
+  {
+   "kind": "B",
+   "src": "2024 県模試12月",
+   "lines": [
+    "Ann: My family went to the lake with Rie's family last weekend.",
+    "Makoto: That's nice. Were you ( ① ) to relax there?",
+    "Ann: Yes. We had a good time. Look at these pictures ( ② ) I took there.",
+    "Makoto: Oh, ( ③ ) dog is this?",
+    "Ann: He is Rie's dog, Ron. I enjoyed walking around the lake with Rie and Ron.",
+    "Makoto: I see."
+   ],
+   "choices": [
+    "something",
+    "whose",
+    "busy",
+    "which",
+    "able",
+    "who"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "オ",
+     "word": "able",
+     "full": [
+      "Makoto: That's nice. Were you ",
+      "able",
+      " to relax there?"
+     ],
+     "point": "be able to ～"
+    },
+    {
+     "m": "②",
+     "ans": "エ",
+     "word": "which",
+     "full": [
+      "Ann: Yes. We had a good time. Look at these pictures ",
+      "which",
+      " I took there."
+     ],
+     "point": "関係代名詞 which（目的格）"
+    },
+    {
+     "m": "③",
+     "ans": "イ",
+     "word": "whose",
+     "full": [
+      "Makoto: Oh, ",
+      "whose",
+      " dog is this?"
+     ],
+     "point": "疑問詞 whose"
+    }
+   ]
+  },
+  {
+   "kind": "B",
+   "src": "2024 県模試1月",
+   "lines": [
+    "Ryo: Look at this picture of flowers. Last Saturday, I went to Flower Park.",
+    "Kate: ( ① ) beautiful!",
+    "Ryo: Do you like flowers?",
+    "Kate: Yes. I want to go to the park, but I don't know ( ② ) it is.",
+    "Ryo: It's in Kaede City. I'll go there ( ③ ) this weekend. Do you want to go there with me?",
+    "Kate: Yes!"
+   ],
+   "choices": [
+    "where",
+    "which",
+    "again",
+    "ago",
+    "about",
+    "how"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "カ",
+     "word": "how",
+     "full": [
+      "Kate: ",
+      "How",
+      " beautiful!"
+     ],
+     "point": "感嘆文 How ～!"
+    },
+    {
+     "m": "②",
+     "ans": "ア",
+     "word": "where",
+     "full": [
+      "Kate: Yes. I want to go to the park, but I don't know ",
+      "where",
+      " it is."
+     ],
+     "point": "間接疑問 where"
+    },
+    {
+     "m": "③",
+     "ans": "ウ",
+     "word": "again",
+     "full": [
+      "Ryo: It's in Kaede City. I'll go there ",
+      "again",
+      " this weekend. Do you want to go there with me?"
+     ],
+     "point": "副詞 again"
+    }
+   ]
+  },
+  {
+   "kind": "B",
+   "src": "2024 県模試2月",
+   "lines": [
+    "Jenny: It has stopped raining. We don't have to use an umbrella ( ① ).",
+    "Shota: That's good. I'm going to go to Chuo Park by bicycle this afternoon.",
+    "Jenny: Do you mean the one ( ② ) has a tower?",
+    "Shota: Right. Are you free this afternoon? Let's play tennis together.",
+    "Jenny: Sounds good. Can you teach me ( ③ ) to play it?",
+    "Shota: Of course."
+   ],
+   "choices": [
+    "already",
+    "what",
+    "which",
+    "how",
+    "it",
+    "anymore"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "カ",
+     "word": "anymore",
+     "full": [
+      "Jenny: It has stopped raining. We don't have to use an umbrella ",
+      "anymore",
+      "."
+     ],
+     "point": "not ～ anymore"
+    },
+    {
+     "m": "②",
+     "ans": "ウ",
+     "word": "which",
+     "full": [
+      "Jenny: Do you mean the one ",
+      "which",
+      " has a tower?"
+     ],
+     "point": "関係代名詞 which（主格）"
+    },
+    {
+     "m": "③",
+     "ans": "エ",
+     "word": "how",
+     "full": [
+      "Jenny: Sounds good. Can you teach me ",
+      "how",
+      " to play it?"
+     ],
+     "point": "how to ～"
+    }
+   ]
+  },
+  {
+   "kind": "B",
+   "src": "2024 プレ1",
+   "lines": [
+    "Sarah: I'm sorry. I couldn't call you last night.",
+    "Kento: No problem. ( ① ) you busy?",
+    "Sarah: Yes. I ( ② ) help my mother because she was sick.",
+    "Kento: That's too bad. Is she OK?",
+    "Sarah: Yes, thank you. She is fine today, so I ( ③ ) call you tonight."
+   ],
+   "choices": [
+    "going to",
+    "were",
+    "didn't",
+    "had to",
+    "will",
+    "want"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "イ",
+     "word": "were",
+     "full": [
+      "Kento: No problem. ",
+      "Were",
+      " you busy?"
+     ],
+     "point": "be動詞の過去形"
+    },
+    {
+     "m": "②",
+     "ans": "エ",
+     "word": "had to",
+     "full": [
+      "Sarah: Yes. I ",
+      "had to",
+      " help my mother because she was sick."
+     ],
+     "point": "had to ～"
+    },
+    {
+     "m": "③",
+     "ans": "オ",
+     "word": "will",
+     "full": [
+      "Sarah: Yes, thank you. She is fine today, so I ",
+      "will",
+      " call you tonight."
+     ],
+     "point": "助動詞 will"
+    }
+   ]
+  },
+  {
+   "kind": "B",
+   "src": "2024 プレ2",
+   "lines": [
+    "Emma: ( ① ) was your weekend?",
+    "Kanta: It was wonderful. I went to the zoo with my little brother. There, I saw a man ( ② ) was good at drawing pictures of animals.",
+    "Emma: Nice! Did you draw any pictures, too?",
+    "Kanta: No. But I took some pictures. ( ③ ) you are interested, I will show you some.",
+    "Emma: I'd like to. I like animals very much."
+   ],
+   "choices": [
+    "if",
+    "before",
+    "how",
+    "what",
+    "who",
+    "which"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "ウ",
+     "word": "how",
+     "full": [
+      "Emma: ",
+      "How",
+      " was your weekend?"
+     ],
+     "point": "How was ～?"
+    },
+    {
+     "m": "②",
+     "ans": "オ",
+     "word": "who",
+     "full": [
+      "Kanta: It was wonderful. I went to the zoo with my little brother. There, I saw a man ",
+      "who",
+      " was good at drawing pictures of animals."
+     ],
+     "point": "関係代名詞 who（主格）"
+    },
+    {
+     "m": "③",
+     "ans": "ア",
+     "word": "if",
+     "full": [
+      "Kanta: No. But I took some pictures. ",
+      "If",
+      " you are interested, I will show you some."
+     ],
+     "point": "接続詞 if"
+    }
+   ]
+  },
+  {
+   "kind": "B",
+   "src": "2024 プレ3",
+   "lines": [
+    "Kate: Shun, ( ① ) you ever been abroad?",
+    "Shun: Yes, Kate. I visited Canada three years ago and China last summer.",
+    "Kate: Oh, that sounds nice! ( ② ) country did you like better, Canada or China?",
+    "Shun: I liked China better. I stayed there for a week, and I ate a lot of delicious food. For me, eating delicious food is very important.",
+    "Kate: I see. ( ③ ) I travel to different countries, I like visiting beautiful places."
+   ],
+   "choices": [
+    "did",
+    "have",
+    "how",
+    "which",
+    "who",
+    "when"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "イ",
+     "word": "have",
+     "full": [
+      "Kate: Shun, ",
+      "have",
+      " you ever been abroad?"
+     ],
+     "point": "現在完了（経験）"
+    },
+    {
+     "m": "②",
+     "ans": "エ",
+     "word": "which",
+     "full": [
+      "Kate: Oh, that sounds nice! ",
+      "Which",
+      " country did you like better, Canada or China?"
+     ],
+     "point": "Which ＋名詞"
+    },
+    {
+     "m": "③",
+     "ans": "カ",
+     "word": "when",
+     "full": [
+      "Kate: I see. ",
+      "When",
+      " I travel to different countries, I like visiting beautiful places."
+     ],
+     "point": "接続詞 when"
+    }
+   ]
+  },
+  {
+   "kind": "B",
+   "src": "2024 プレファイナル",
+   "lines": [
+    "Pete: Hi, Rika! Do you know about the zoo ( ① ) opened in our city last week?",
+    "Rika: Yes. I hear there are about 300 kinds of animals.",
+    "Pete: I see. ( ② ) you visited the zoo yet?",
+    "Rika: No. I'm ( ③ ) to visit the zoo this weekend.",
+    "Pete: That's good! I hope you'll have a good time."
+   ],
+   "choices": [
+    "did",
+    "have",
+    "will",
+    "going",
+    "who",
+    "which"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "カ",
+     "word": "which",
+     "full": [
+      "Pete: Hi, Rika! Do you know about the zoo ",
+      "which",
+      " opened in our city last week?"
+     ],
+     "point": "関係代名詞 which（主格）"
+    },
+    {
+     "m": "②",
+     "ans": "イ",
+     "word": "have",
+     "full": [
+      "Pete: I see. ",
+      "Have",
+      " you visited the zoo yet?"
+     ],
+     "point": "現在完了（完了）"
+    },
+    {
+     "m": "③",
+     "ans": "エ",
+     "word": "going",
+     "full": [
+      "Rika: No. I'm ",
+      "going",
+      " to visit the zoo this weekend."
+     ],
+     "point": "be going to ～"
+    }
+   ]
+  },
+  {
+   "kind": "A",
+   "src": "2023 県模試7月",
+   "q": 1,
+   "lines": [
+    "A: What did you do yesterday?",
+    "B: I watched a soccer game ( ) TV."
+   ],
+   "choices": [
+    "to",
+    "on",
+    "at",
+    "for"
+   ],
+   "ans": "イ",
+   "word": "on",
+   "full": [
+    "B: I watched a soccer game ",
+    "on",
+    " TV."
+   ],
+   "point": "on TV"
+  },
+  {
+   "kind": "A",
+   "src": "2023 県模試7月",
+   "q": 2,
+   "lines": [
+    "A: Who will join our party?",
+    "B: Mike, Yuta, and Kota will ( ) and bring some snacks."
+   ],
+   "choices": [
+    "comes",
+    "came",
+    "coming",
+    "come"
+   ],
+   "ans": "エ",
+   "word": "come",
+   "full": [
+    "B: Mike, Yuta, and Kota will ",
+    "come",
+    " and bring some snacks."
+   ],
+   "point": "助動詞＋動詞の原形"
+  },
+  {
+   "kind": "A",
+   "src": "2023 県模試7月",
+   "q": 3,
+   "lines": [
+    "A: Do you like Japanese things such as yukata?",
+    "B: I ( ) not sure. I don't know much about your country."
+   ],
+   "choices": [
+    "am",
+    "do",
+    "be",
+    "did"
+   ],
+   "ans": "ア",
+   "word": "am",
+   "full": [
+    "B: I ",
+    "am",
+    " not sure. I don't know much about your country."
+   ],
+   "point": "be動詞"
+  },
+  {
+   "kind": "B",
+   "src": "2023 県模試8月",
+   "lines": [
+    "A: Kenji, the school festival is in November.",
+    "B: Yes. Next week, our class ( ① ) talk about it. Do you have any ideas?",
+    "A: I want to cook and sell some food. What did you do last year?",
+    "B: We sang some popular songs in front of many people. ( ② ) was fun.",
+    "A: That's nice. I think ( ③ ) enjoyed the songs."
+   ],
+   "choices": [
+    "was",
+    "will",
+    "it",
+    "they",
+    "he",
+    "she"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "イ",
+     "word": "will",
+     "full": [
+      "B: Yes. Next week, our class ",
+      "will",
+      " talk about it. Do you have any ideas?"
+     ],
+     "point": "助動詞 will"
+    },
+    {
+     "m": "②",
+     "ans": "ウ",
+     "word": "it",
+     "full": [
+      "B: We sang some popular songs in front of many people. ",
+      "It",
+      " was fun."
+     ],
+     "point": "代名詞 it"
+    },
+    {
+     "m": "③",
+     "ans": "エ",
+     "word": "they",
+     "full": [
+      "A: That's nice. I think ",
+      "they",
+      " enjoyed the songs."
+     ],
+     "point": "代名詞 they"
+    }
+   ]
+  },
+  {
+   "kind": "B",
+   "src": "2023 県模試12月",
+   "lines": [
+    "A: It's almost noon. Luke, ( ① ) eat lunch. I'm hungry.",
+    "B: Me, too. Oh, the cloth for your lunch box is beautiful.",
+    "A: This kind ( ② ) cloth is tenugui.",
+    "B: I didn't know that. Can you tell me about it?",
+    "A: Sure. It's a traditional Japanese towel. I have a friend ( ③ ) likes tenugui very much, and he gave it to me."
+   ],
+   "choices": [
+    "at",
+    "of",
+    "what",
+    "who",
+    "let's",
+    "just"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "オ",
+     "word": "let's",
+     "full": [
+      "A: It's almost noon. Luke, ",
+      "let's",
+      " eat lunch. I'm hungry."
+     ],
+     "point": "Let's ～"
+    },
+    {
+     "m": "②",
+     "ans": "イ",
+     "word": "of",
+     "full": [
+      "A: This kind ",
+      "of",
+      " cloth is tenugui."
+     ],
+     "point": "kind of ～"
+    },
+    {
+     "m": "③",
+     "ans": "エ",
+     "word": "who",
+     "full": [
+      "A: Sure. It's a traditional Japanese towel. I have a friend ",
+      "who",
+      " likes tenugui very much, and he gave it to me."
+     ],
+     "point": "関係代名詞 who（主格）"
+    }
+   ]
+  },
+  {
+   "kind": "B",
+   "src": "2023 県模試1月",
+   "lines": [
+    "A: I really enjoyed your piano performance ( ① ) Sunday.",
+    "B: Thank you. I was happy because you came to see it. Do you play the piano?",
+    "A: Yes, I do. But I haven't played it ( ② ) I came to Japan.",
+    "B: Really? You can come to my house to play it ( ③ ) you want to do it.",
+    "A: Thank you. You are kind."
+   ],
+   "choices": [
+    "next",
+    "last",
+    "since",
+    "before",
+    "that",
+    "if"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "イ",
+     "word": "last",
+     "full": [
+      "A: I really enjoyed your piano performance ",
+      "last",
+      " Sunday."
+     ],
+     "point": "last ～（この前の）"
+    },
+    {
+     "m": "②",
+     "ans": "ウ",
+     "word": "since",
+     "full": [
+      "A: Yes, I do. But I haven't played it ",
+      "since",
+      " I came to Japan."
+     ],
+     "point": "現在完了＋since"
+    },
+    {
+     "m": "③",
+     "ans": "カ",
+     "word": "if",
+     "full": [
+      "B: Really? You can come to my house to play it ",
+      "if",
+      " you want to do it."
+     ],
+     "point": "接続詞 if"
+    }
+   ]
+  },
+  {
+   "kind": "B",
+   "src": "2023 県模試2月",
+   "lines": [
+    "A: Look ( ① ) that house. It was built about two hundred years ago.",
+    "B: Wow! Who ( ② ) in the house now?",
+    "A: No one does, but Mr. Suzuki ( ③ ) there about twenty years ago.",
+    "B: Who is Mr. Suzuki?",
+    "A: He was from this city, and he was later known as a great doctor."
+   ],
+   "choices": [
+    "live",
+    "lived",
+    "lives",
+    "living",
+    "at",
+    "to"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "オ",
+     "word": "at",
+     "full": [
+      "A: Look ",
+      "at",
+      " that house. It was built about two hundred years ago."
+     ],
+     "point": "look at ～"
+    },
+    {
+     "m": "②",
+     "ans": "ウ",
+     "word": "lives",
+     "full": [
+      "B: Wow! Who ",
+      "lives",
+      " in the house now?"
+     ],
+     "point": "疑問詞 who（主語）＋3単現"
+    },
+    {
+     "m": "③",
+     "ans": "イ",
+     "word": "lived",
+     "full": [
+      "A: No one does, but Mr. Suzuki ",
+      "lived",
+      " there about twenty years ago."
+     ],
+     "point": "過去形"
+    }
+   ]
+  },
+  {
+   "kind": "B",
+   "src": "2023 プレ1",
+   "lines": [
+    "A: ( ① ) are you going to do this afternoon?",
+    "B: I have nothing to do this afternoon.",
+    "A: Then, ( ② ) you go to see a movie with me?",
+    "B: Of course. Did you ask John, too?",
+    "A: Yes, but he said he ( ③ ). He has to go to a Japanese school."
+   ],
+   "choices": [
+    "will",
+    "could come",
+    "when",
+    "couldn't come",
+    "did",
+    "what"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "カ",
+     "word": "what",
+     "full": [
+      "A: ",
+      "What",
+      " are you going to do this afternoon?"
+     ],
+     "point": "疑問詞 what"
+    },
+    {
+     "m": "②",
+     "ans": "ア",
+     "word": "will",
+     "full": [
+      "A: Then, ",
+      "will",
+      " you go to see a movie with me?"
+     ],
+     "point": "Will you ～?（依頼・勧誘）"
+    },
+    {
+     "m": "③",
+     "ans": "エ",
+     "word": "couldn't come",
+     "full": [
+      "A: Yes, but he said he ",
+      "couldn't come",
+      ". He has to go to a Japanese school."
+     ],
+     "point": "時制の一致"
+    }
+   ]
+  },
+  {
+   "kind": "B",
+   "src": "2023 プレ2",
+   "lines": [
+    "A: I hear you are going to visit Hokkaido.",
+    "B: Yes. I will go there ( ① ) summer vacation.",
+    "A: That's nice! ( ② ) are you going to leave here?",
+    "B: I'm going to leave on August 7 and come back on the 17. I have a lot of things ( ③ ) in Hokkaido.",
+    "A: That's great. I hope you will have a nice trip."
+   ],
+   "choices": [
+    "why",
+    "to do",
+    "during",
+    "when",
+    "with",
+    "doing"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "ウ",
+     "word": "during",
+     "full": [
+      "B: Yes. I will go there ",
+      "during",
+      " summer vacation."
+     ],
+     "point": "前置詞 during"
+    },
+    {
+     "m": "②",
+     "ans": "エ",
+     "word": "when",
+     "full": [
+      "A: That's nice! ",
+      "When",
+      " are you going to leave here?"
+     ],
+     "point": "疑問詞 when"
+    },
+    {
+     "m": "③",
+     "ans": "イ",
+     "word": "to do",
+     "full": [
+      "B: I'm going to leave on August 7 and come back on the 17. I have a lot of things ",
+      "to do",
+      " in Hokkaido."
+     ],
+     "point": "不定詞（形容詞的用法）"
+    }
+   ]
+  },
+  {
+   "kind": "B",
+   "src": "2023 プレ3",
+   "lines": [
+    "A: Have you finished your English homework yet?",
+    "B: Not yet. How about you?",
+    "A: I ( ① ) it yesterday.",
+    "B: Oh, did you? ( ② ) did you write about?",
+    "A: I wrote about my best memory during the summer vacation. I swam in the sea ( ③ ) was famous for dolphins. It was exciting!"
+   ],
+   "choices": [
+    "finished",
+    "have finished",
+    "how",
+    "what",
+    "when",
+    "that"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "ア",
+     "word": "finished",
+     "full": [
+      "A: I ",
+      "finished",
+      " it yesterday."
+     ],
+     "point": "過去形（yesterday）"
+    },
+    {
+     "m": "②",
+     "ans": "エ",
+     "word": "what",
+     "full": [
+      "B: Oh, did you? ",
+      "What",
+      " did you write about?"
+     ],
+     "point": "疑問詞 what"
+    },
+    {
+     "m": "③",
+     "ans": "カ",
+     "word": "that",
+     "full": [
+      "A: I wrote about my best memory during the summer vacation. I swam in the sea ",
+      "that",
+      " was famous for dolphins. It was exciting!"
+     ],
+     "point": "関係代名詞 that（主格）"
+    }
+   ]
+  },
+  {
+   "kind": "B",
+   "src": "2023 プレファイナル",
+   "lines": [
+    "A: ( ① ) did you spend your summer vacation?",
+    "B: I visited my friend in Australia. He stayed with us last year. I was happy to see him again.",
+    "A: Oh, that sounds nice! ( ② ) did you go there with?",
+    "B: I went there alone. It was a great experience for me!",
+    "A: That's nice! I ( ③ ) to go to foreign countries for a long time."
+   ],
+   "choices": [
+    "have been wanting",
+    "have wanted",
+    "how",
+    "whose",
+    "who",
+    "when"
+   ],
+   "items": [
+    {
+     "m": "①",
+     "ans": "ウ",
+     "word": "how",
+     "full": [
+      "A: ",
+      "How",
+      " did you spend your summer vacation?"
+     ],
+     "point": "疑問詞 how"
+    },
+    {
+     "m": "②",
+     "ans": "オ",
+     "word": "who",
+     "full": [
+      "A: Oh, that sounds nice! ",
+      "Who",
+      " did you go there with?"
+     ],
+     "point": "疑問詞 who"
+    },
+    {
+     "m": "③",
+     "ans": "イ",
+     "word": "have wanted",
+     "full": [
+      "A: That's nice! I ",
+      "have wanted",
+      " to go to foreign countries for a long time."
+     ],
+     "point": "現在完了（継続）"
+    }
+   ]
+  },
+  {
+   "kind": "A",
+   "src": "2022 県模試7月",
+   "q": 1,
+   "lines": [
+    "A: Is this basketball yours or your sister's?",
+    "B: It's ( )."
+   ],
+   "choices": [
+    "my",
+    "me",
+    "her",
+    "hers"
+   ],
+   "ans": "エ",
+   "word": "hers",
+   "full": [
+    "B: It's ",
+    "hers",
+    "."
+   ],
+   "point": "所有代名詞"
+  },
+  {
+   "kind": "A",
+   "src": "2022 県模試7月",
+   "q": 2,
+   "lines": [
+    "A: What sport do you like?",
+    "B: Soccer. I am good ( ) playing soccer."
+   ],
+   "choices": [
+    "in",
+    "on",
+    "at",
+    "of"
+   ],
+   "ans": "ウ",
+   "word": "at",
+   "full": [
+    "B: Soccer. I am good ",
+    "at",
+    " playing soccer."
+   ],
+   "point": "be good at ～"
+  },
+  {
+   "kind": "A",
+   "src": "2022 県模試7月",
+   "q": 3,
+   "lines": [
+    "A: Who is playing the piano there?",
+    "B: My new classmate, Ryo is. I think he plays the piano ( ) than any other student in our school."
+   ],
+   "choices": [
+    "well",
+    "better",
+    "best",
+    "most"
+   ],
+   "ans": "イ",
+   "word": "better",
+   "full": [
+    "B: My new classmate, Ryo is. I think he plays the piano ",
+    "better",
+    " than any other student in our school."
+   ],
+   "point": "比較級＋than any other"
+  },
+  {
+   "kind": "A",
+   "src": "2022 県模試8月",
+   "q": 1,
+   "lines": [
+    "A: What will you do for your mother's birthday?",
+    "B: I'll ( ) her some flowers."
+   ],
+   "choices": [
+    "take",
+    "give",
+    "have",
+    "come"
+   ],
+   "ans": "イ",
+   "word": "give",
+   "full": [
+    "B: I'll ",
+    "give",
+    " her some flowers."
+   ],
+   "point": "give＋人＋物"
+  },
+  {
+   "kind": "A",
+   "src": "2022 県模試8月",
+   "q": 2,
+   "lines": [
+    "A: Mary, where are you going? Did you do your homework?",
+    "B: Yes, I ( ) it last night. I'm going to Kate's house to watch a movie with her."
+   ],
+   "choices": [
+    "finish",
+    "finishes",
+    "was finishing",
+    "finished"
+   ],
+   "ans": "エ",
+   "word": "finished",
+   "full": [
+    "B: Yes, I ",
+    "finished",
+    " it last night. I'm going to Kate's house to watch a movie with her."
+   ],
+   "point": "過去形"
+  },
+  {
+   "kind": "A",
+   "src": "2022 県模試8月",
+   "q": 3,
+   "lines": [
+    "A: Can you explain the word \"( )\" in English?",
+    "B: OK. We usually go there when we become sick."
+   ],
+   "choices": [
+    "park",
+    "hospital",
+    "library",
+    "school"
+   ],
+   "ans": "イ",
+   "word": "hospital",
+   "full": [
+    "A: Can you explain the word \"",
+    "Hospital",
+    "\" in English?"
+   ],
+   "point": "名詞（語い）"
+  },
+  {
+   "kind": "A",
+   "src": "2022 県模試12月",
+   "q": 1,
+   "lines": [
+    "A: Do you have ( ) plans for the spring vacation?",
+    "B: Yes. I'm going to visit one of my friends by bike."
+   ],
+   "choices": [
+    "any",
+    "a",
+    "every",
+    "another"
+   ],
+   "ans": "ア",
+   "word": "any",
+   "full": [
+    "A: Do you have ",
+    "any",
+    " plans for the spring vacation?"
+   ],
+   "point": "any（疑問文）"
+  },
+  {
+   "kind": "A",
+   "src": "2022 県模試12月",
+   "q": 2,
+   "lines": [
+    "A: Hello?",
+    "B: ( ) I speak to Kumi?",
+    "A: Sorry, who am I speaking to?"
+   ],
+   "choices": [
+    "Must",
+    "Have",
+    "May",
+    "Will"
+   ],
+   "ans": "ウ",
+   "word": "May",
+   "full": [
+    "B: ",
+    "May",
+    " I speak to Kumi?"
+   ],
+   "point": "May I ～?（電話）"
+  },
+  {
+   "kind": "A",
+   "src": "2022 県模試12月",
+   "q": 3,
+   "lines": [
+    "A: Oh, there is something over there. It's an eraser. Is it ( )?",
+    "B: No, it isn't. I have one in my pencil case."
+   ],
+   "choices": [
+    "mine",
+    "yours",
+    "you",
+    "my"
+   ],
+   "ans": "イ",
+   "word": "yours",
+   "full": [
+    "A: Oh, there is something over there. It's an eraser. Is it ",
+    "yours",
+    "?"
+   ],
+   "point": "所有代名詞"
+  },
+  {
+   "kind": "A",
+   "src": "2022 県模試1月",
+   "q": 1,
+   "lines": [
+    "A: What are you going to do this afternoon?",
+    "B: I'm going to do my homework. My teacher told me to ( ) a report."
+   ],
+   "choices": [
+    "write",
+    "writing",
+    "wrote",
+    "writes"
+   ],
+   "ans": "ア",
+   "word": "write",
+   "full": [
+    "B: I'm going to do my homework. My teacher told me to ",
+    "write",
+    " a report."
+   ],
+   "point": "tell＋人＋to ～"
+  },
+  {
+   "kind": "A",
+   "src": "2022 県模試1月",
+   "q": 2,
+   "lines": [
+    "A: How many sisters do you have?",
+    "B: I have two sisters. They ( ) eighteen and sixteen years old."
+   ],
+   "choices": [
+    "be",
+    "were",
+    "are",
+    "is"
+   ],
+   "ans": "ウ",
+   "word": "are",
+   "full": [
+    "B: I have two sisters. They ",
+    "are",
+    " eighteen and sixteen years old."
+   ],
+   "point": "be動詞（現在・複数）"
+  },
+  {
+   "kind": "A",
+   "src": "2022 県模試1月",
+   "q": 3,
+   "lines": [
+    "A: Does this show the weather for the next week?",
+    "B: Yes. It'll be rainy from Sunday to Thursday, ( ) it'll be sunny on Friday and Saturday."
+   ],
+   "choices": [
+    "or",
+    "so",
+    "but",
+    "because"
+   ],
+   "ans": "ウ",
+   "word": "but",
+   "full": [
+    "B: Yes. It'll be rainy from Sunday to Thursday, ",
+    "but",
+    " it'll be sunny on Friday and Saturday."
+   ],
+   "point": "接続詞 but"
+  },
+  {
+   "kind": "A",
+   "src": "2022 県模試2月",
+   "q": 1,
+   "lines": [
+    "A: You look happy. What's up?",
+    "B: I went fishing this morning and ( ) thirty fish."
+   ],
+   "choices": [
+    "caught",
+    "catch",
+    "catching",
+    "catches"
+   ],
+   "ans": "ア",
+   "word": "caught",
+   "full": [
+    "B: I went fishing this morning and ",
+    "caught",
+    " thirty fish."
+   ],
+   "point": "過去形（不規則動詞）"
+  },
+  {
+   "kind": "A",
+   "src": "2022 県模試2月",
+   "q": 2,
+   "lines": [
+    "A: What kind of house do you want to live in in the future?",
+    "B: Well, I want to live in a house ( ) has many rooms."
+   ],
+   "choices": [
+    "who",
+    "which",
+    "when",
+    "what"
+   ],
+   "ans": "イ",
+   "word": "which",
+   "full": [
+    "B: Well, I want to live in a house ",
+    "which",
+    " has many rooms."
+   ],
+   "point": "関係代名詞 which（主格）"
+  },
+  {
+   "kind": "A",
+   "src": "2022 県模試2月",
+   "q": 3,
+   "lines": [
+    "A: Where is your brother in this picture? I can't find him.",
+    "B: This boy ( ) a red cap is my brother, and this is me."
+   ],
+   "choices": [
+    "wore",
+    "wear",
+    "worn",
+    "wearing"
+   ],
+   "ans": "エ",
+   "word": "wearing",
+   "full": [
+    "B: This boy ",
+    "wearing",
+    " a red cap is my brother, and this is me."
+   ],
+   "point": "現在分詞の後置修飾"
+  },
+  {
+   "kind": "A",
+   "src": "2022 プレ1",
+   "q": 1,
+   "lines": [
+    "A: Did you see my sisters today?",
+    "B: Yes. I saw ( ) in the library in the morning."
+   ],
+   "choices": [
+    "her",
+    "you",
+    "it",
+    "them"
+   ],
+   "ans": "エ",
+   "word": "them",
+   "full": [
+    "B: Yes. I saw ",
+    "them",
+    " in the library in the morning."
+   ],
+   "point": "代名詞（目的格）"
+  },
+  {
+   "kind": "A",
+   "src": "2022 プレ1",
+   "q": 2,
+   "lines": [
+    "A: Who studied math with you?",
+    "B: Ayumi and Peter ( )."
+   ],
+   "choices": [
+    "do",
+    "did",
+    "are",
+    "were"
+   ],
+   "ans": "イ",
+   "word": "did",
+   "full": [
+    "B: Ayumi and Peter ",
+    "did",
+    "."
+   ],
+   "point": "疑問詞 who（主語）への答え方"
+  },
+  {
+   "kind": "A",
+   "src": "2022 プレ1",
+   "q": 3,
+   "lines": [
+    "A: Your new bike is very nice, Lina.",
+    "B: Thank you. I ( ) it from my father last week."
+   ],
+   "choices": [
+    "got",
+    "gets",
+    "will get",
+    "get"
+   ],
+   "ans": "ア",
+   "word": "got",
+   "full": [
+    "B: Thank you. I ",
+    "got",
+    " it from my father last week."
+   ],
+   "point": "過去形（不規則動詞）"
+  },
+  {
+   "kind": "A",
+   "src": "2022 プレ2",
+   "q": 1,
+   "lines": [
+    "A: Who gets up the ( ) in your family?",
+    "B: My father does. He gets up at five every morning."
+   ],
+   "choices": [
+    "early",
+    "earlier",
+    "earliest",
+    "as early"
+   ],
+   "ans": "ウ",
+   "word": "earliest",
+   "full": [
+    "A: Who gets up the ",
+    "earliest",
+    " in your family?"
+   ],
+   "point": "最上級"
+  },
+  {
+   "kind": "A",
+   "src": "2022 プレ2",
+   "q": 2,
+   "lines": [
+    "A: Is Joe your friend?",
+    "B: Yes. I have ( ) him since 2010."
+   ],
+   "choices": [
+    "knew",
+    "knowing",
+    "known",
+    "know"
+   ],
+   "ans": "ウ",
+   "word": "known",
+   "full": [
+    "B: Yes. I have ",
+    "known",
+    " him since 2010."
+   ],
+   "point": "現在完了（継続）"
+  },
+  {
+   "kind": "A",
+   "src": "2022 プレ2",
+   "q": 3,
+   "lines": [
+    "A: This is a book ( ) tells us about science.",
+    "B: I see. Can I read it?"
+   ],
+   "choices": [
+    "which",
+    "what",
+    "who",
+    "where"
+   ],
+   "ans": "ア",
+   "word": "which",
+   "full": [
+    "A: This is a book ",
+    "which",
+    " tells us about science."
+   ],
+   "point": "関係代名詞 which（主格）"
+  },
+  {
+   "kind": "A",
+   "src": "2022 プレ3",
+   "q": 1,
+   "lines": [
+    "A: How will the weather be tomorrow?",
+    "B: I hear it will be rainy in the morning, ( ) it will be sunny in the afternoon."
+   ],
+   "choices": [
+    "if",
+    "but",
+    "as",
+    "or"
+   ],
+   "ans": "イ",
+   "word": "but",
+   "full": [
+    "B: I hear it will be rainy in the morning, ",
+    "but",
+    " it will be sunny in the afternoon."
+   ],
+   "point": "接続詞 but"
+  },
+  {
+   "kind": "A",
+   "src": "2022 プレ3",
+   "q": 2,
+   "lines": [
+    "A: Let's have dinner in that restaurant.",
+    "B: Sorry, I don't have much time ( ) dinner tonight."
+   ],
+   "choices": [
+    "to eat",
+    "eats",
+    "ate",
+    "has eaten"
+   ],
+   "ans": "ア",
+   "word": "to eat",
+   "full": [
+    "B: Sorry, I don't have much time ",
+    "to eat",
+    " dinner tonight."
+   ],
+   "point": "不定詞（形容詞的用法）"
+  },
+  {
+   "kind": "A",
+   "src": "2022 プレ3",
+   "q": 3,
+   "lines": [
+    "A: Do you have any sisters?",
+    "B: No. If I ( ) a sister, I would go shopping with her."
+   ],
+   "choices": [
+    "will have",
+    "have",
+    "having",
+    "had"
+   ],
+   "ans": "エ",
+   "word": "had",
+   "full": [
+    "B: No. If I ",
+    "had",
+    " a sister, I would go shopping with her."
+   ],
+   "point": "仮定法過去"
+  },
+  {
+   "kind": "A",
+   "src": "2022 プレファイナル",
+   "q": 1,
+   "lines": [
+    "A: What ( ) you do after school yesterday?",
+    "B: I played soccer with my friends."
+   ],
+   "choices": [
+    "do",
+    "are",
+    "did",
+    "were"
+   ],
+   "ans": "ウ",
+   "word": "did",
+   "full": [
+    "A: What ",
+    "did",
+    " you do after school yesterday?"
+   ],
+   "point": "一般動詞の過去の疑問文"
+  },
+  {
+   "kind": "A",
+   "src": "2022 プレファイナル",
+   "q": 2,
+   "lines": [
+    "A: You have a lot of pictures. They are very beautiful.",
+    "B: Yes. They were ( ) by my father on the beach in Okinawa."
+   ],
+   "choices": [
+    "take",
+    "took",
+    "taking",
+    "taken"
+   ],
+   "ans": "エ",
+   "word": "taken",
+   "full": [
+    "B: Yes. They were ",
+    "taken",
+    " by my father on the beach in Okinawa."
+   ],
+   "point": "受け身（過去分詞）"
+  },
+  {
+   "kind": "A",
+   "src": "2022 プレファイナル",
+   "q": 3,
+   "lines": [
+    "A: Do you have any friends in Osaka?",
+    "B: Yes, I do. I have two friends who ( ) there."
+   ],
+   "choices": [
+    "live",
+    "lives",
+    "living",
+    "to live"
+   ],
+   "ans": "ア",
+   "word": "live",
+   "full": [
+    "B: Yes, I do. I have two friends who ",
+    "live",
+    " there."
+   ],
+   "point": "関係代名詞 who＋動詞（先行詞が複数）"
+  },
+  {
+   "kind": "A",
+   "src": "2021 県模試7月",
+   "q": 1,
+   "lines": [
+    "A: Yumi, do you know Tomoya's sister? I hear she is here today.",
+    "B: She is ( ) to music near the window."
+   ],
+   "choices": [
+    "listened",
+    "listening",
+    "listens",
+    "listen"
+   ],
+   "ans": "イ",
+   "word": "listening",
+   "full": [
+    "B: She is ",
+    "listening",
+    " to music near the window."
+   ],
+   "point": "現在進行形"
+  },
+  {
+   "kind": "A",
+   "src": "2021 県模試7月",
+   "q": 2,
+   "lines": [
+    "A: Do you want some milk in your tea?",
+    "B: No, thank you. I always have tea ( ) milk."
+   ],
+   "choices": [
+    "some",
+    "without",
+    "any",
+    "a lot of"
+   ],
+   "ans": "イ",
+   "word": "without",
+   "full": [
+    "B: No, thank you. I always have tea ",
+    "without",
+    " milk."
+   ],
+   "point": "前置詞 without"
+  },
+  {
+   "kind": "A",
+   "src": "2021 県模試7月",
+   "q": 3,
+   "lines": [
+    "A: I don't think this question ( ) easy.",
+    "B: Oh, really? It's easy for me."
+   ],
+   "choices": [
+    "are",
+    "are not",
+    "is",
+    "is not"
+   ],
+   "ans": "ウ",
+   "word": "is",
+   "full": [
+    "A: I don't think this question ",
+    "is",
+    " easy."
+   ],
+   "point": "I don't think ～（否定は前に）"
+  },
+  {
+   "kind": "A",
+   "src": "2021 県模試8月",
+   "q": 1,
+   "lines": [
+    "A: Mom, can I eat lunch?",
+    "B: Wash your hands ( ) eating."
+   ],
+   "choices": [
+    "around",
+    "under",
+    "before",
+    "from"
+   ],
+   "ans": "ウ",
+   "word": "before",
+   "full": [
+    "B: Wash your hands ",
+    "before",
+    " eating."
+   ],
+   "point": "前置詞 before＋動名詞"
+  },
+  {
+   "kind": "A",
+   "src": "2021 県模試8月",
+   "q": 2,
+   "lines": [
+    "A: Are these James's pencils?",
+    "B: No. They are ( )."
+   ],
+   "choices": [
+    "I",
+    "my",
+    "me",
+    "mine"
+   ],
+   "ans": "エ",
+   "word": "mine",
+   "full": [
+    "B: No. They are ",
+    "mine",
+    "."
+   ],
+   "point": "所有代名詞"
+  },
+  {
+   "kind": "A",
+   "src": "2021 県模試8月",
+   "q": 3,
+   "lines": [
+    "A: This coat is really good. But it's too small. Do you have a bigger ( )?",
+    "B: Yes, we do. How about this?"
+   ],
+   "choices": [
+    "one",
+    "that",
+    "it",
+    "any"
+   ],
+   "ans": "ア",
+   "word": "one",
+   "full": [
+    "A: This coat is really good. But it's too small. Do you have a bigger ",
+    "one",
+    "?"
+   ],
+   "point": "代名詞 one"
+  },
+  {
+   "kind": "A",
+   "src": "2021 県模試12月",
+   "q": 1,
+   "lines": [
+    "A: It's a little hot in this room. ( ) I open the window?",
+    "B: Sure! Let's get some cool air."
+   ],
+   "choices": [
+    "Please",
+    "Can",
+    "Good",
+    "What"
+   ],
+   "ans": "イ",
+   "word": "Can",
+   "full": [
+    "A: It's a little hot in this room. ",
+    "Can",
+    " I open the window?"
+   ],
+   "point": "Can I ～?"
+  },
+  {
+   "kind": "A",
+   "src": "2021 県模試12月",
+   "q": 2,
+   "lines": [
+    "A: Are there any students in the library?",
+    "B: Yes. Two girls are doing ( ) homework."
+   ],
+   "choices": [
+    "they",
+    "their",
+    "them",
+    "theirs"
+   ],
+   "ans": "イ",
+   "word": "their",
+   "full": [
+    "B: Yes. Two girls are doing ",
+    "their",
+    " homework."
+   ],
+   "point": "代名詞（所有格）"
+  },
+  {
+   "kind": "A",
+   "src": "2021 県模試12月",
+   "q": 3,
+   "lines": [
+    "A: Are you free next Sunday? Let's play tennis.",
+    "B: Sorry, I'm going to see a movie with my brother. Let's go on ( ) day."
+   ],
+   "choices": [
+    "all",
+    "other",
+    "every",
+    "another"
+   ],
+   "ans": "エ",
+   "word": "another",
+   "full": [
+    "B: Sorry, I'm going to see a movie with my brother. Let's go on ",
+    "another",
+    " day."
+   ],
+   "point": "another ＋単数名詞"
+  },
+  {
+   "kind": "A",
+   "src": "2021 県模試1月",
+   "q": 1,
+   "lines": [
+    "A: This is a good season for onsen. Have you ever been ( ) Beppu Onsen?",
+    "B: No, I haven't."
+   ],
+   "choices": [
+    "to",
+    "by",
+    "with",
+    "from"
+   ],
+   "ans": "ア",
+   "word": "to",
+   "full": [
+    "A: This is a good season for onsen. Have you ever been ",
+    "to",
+    " Beppu Onsen?"
+   ],
+   "point": "have been to ～"
+  },
+  {
+   "kind": "A",
+   "src": "2021 県模試1月",
+   "q": 2,
+   "lines": [
+    "A: I hope that more people will think about something ( ) we can do at home to make the river in our town clean.",
+    "B: I agree. Let's make a poster to tell about it."
+   ],
+   "choices": [
+    "why",
+    "what",
+    "where",
+    "that"
+   ],
+   "ans": "エ",
+   "word": "that",
+   "full": [
+    "A: I hope that more people will think about something ",
+    "that",
+    " we can do at home to make the river in our town clean."
+   ],
+   "point": "関係代名詞 that（目的格）"
+  },
+  {
+   "kind": "A",
+   "src": "2021 県模試1月",
+   "q": 3,
+   "lines": [
+    "A: You went to Australia with Nancy last month, right?",
+    "B: Yes, I did. I stayed at Nancy's house. I had a good time with ( ) family."
+   ],
+   "choices": [
+    "our",
+    "her",
+    "my",
+    "their"
+   ],
+   "ans": "イ",
+   "word": "her",
+   "full": [
+    "B: Yes, I did. I stayed at Nancy's house. I had a good time with ",
+    "her",
+    " family."
+   ],
+   "point": "代名詞（所有格）"
+  },
+  {
+   "kind": "A",
+   "src": "2021 県模試2月",
+   "q": 1,
+   "lines": [
+    "A: Did you watch the baseball game on TV last night? It was very exciting.",
+    "B: Of course, I did. I think people ( ) saw it in the stadium were very happy."
+   ],
+   "choices": [
+    "which",
+    "who",
+    "when",
+    "where"
+   ],
+   "ans": "イ",
+   "word": "who",
+   "full": [
+    "B: Of course, I did. I think people ",
+    "who",
+    " saw it in the stadium were very happy."
+   ],
+   "point": "関係代名詞 who（主格）"
+  },
+  {
+   "kind": "A",
+   "src": "2021 県模試2月",
+   "q": 2,
+   "lines": [
+    "A: The girl ( ) by the window is my friend Kate. She is very good at basketball.",
+    "B: Great! I want to play basketball with her. Can you introduce her to me?"
+   ],
+   "choices": [
+    "sit",
+    "sitting",
+    "was sitting",
+    "sits"
+   ],
+   "ans": "イ",
+   "word": "sitting",
+   "full": [
+    "A: The girl ",
+    "sitting",
+    " by the window is my friend Kate. She is very good at basketball."
+   ],
+   "point": "現在分詞の後置修飾"
+  },
+  {
+   "kind": "A",
+   "src": "2021 県模試2月",
+   "q": 3,
+   "lines": [
+    "A: It's a little cold in Japan. ( ) the weather in Australia today?",
+    "B: It's summer in Australia now, so it is sunny and hot."
+   ],
+   "choices": [
+    "What's",
+    "What will be",
+    "How's",
+    "How was"
+   ],
+   "ans": "ウ",
+   "word": "How's",
+   "full": [
+    "A: It's a little cold in Japan. ",
+    "How's",
+    " the weather in Australia today?"
+   ],
+   "point": "How is the weather ～?"
+  },
+  {
+   "kind": "A",
+   "src": "2021 プレ1",
+   "q": 1,
+   "lines": [
+    "A: What ( ) you doing when I called you?",
+    "B: I was reading a book on a bus."
+   ],
+   "choices": [
+    "are",
+    "were",
+    "do",
+    "did"
+   ],
+   "ans": "イ",
+   "word": "were",
+   "full": [
+    "A: What ",
+    "were",
+    " you doing when I called you?"
+   ],
+   "point": "過去進行形"
+  },
+  {
+   "kind": "A",
+   "src": "2021 プレ1",
+   "q": 2,
+   "lines": [
+    "A: My sister really liked your present.",
+    "B: I'm glad ( ) that."
+   ],
+   "choices": [
+    "will hear",
+    "hear",
+    "heard",
+    "to hear"
+   ],
+   "ans": "エ",
+   "word": "to hear",
+   "full": [
+    "B: I'm glad ",
+    "to hear",
+    " that."
+   ],
+   "point": "感情の原因の不定詞"
+  },
+  {
+   "kind": "A",
+   "src": "2021 プレ1",
+   "q": 3,
+   "lines": [
+    "A: Is the bag by the door ( )?",
+    "B: No. The one on the desk is mine."
+   ],
+   "choices": [
+    "you",
+    "your",
+    "yours",
+    "you're"
+   ],
+   "ans": "ウ",
+   "word": "yours",
+   "full": [
+    "A: Is the bag by the door ",
+    "yours",
+    "?"
+   ],
+   "point": "所有代名詞"
+  },
+  {
+   "kind": "A",
+   "src": "2021 プレ2",
+   "q": 1,
+   "lines": [
+    "A: How long ( ) you been watching TV?",
+    "B: For an hour. It's an interesting program."
+   ],
+   "choices": [
+    "are",
+    "do",
+    "were",
+    "have"
+   ],
+   "ans": "エ",
+   "word": "have",
+   "full": [
+    "A: How long ",
+    "have",
+    " you been watching TV?"
+   ],
+   "point": "現在完了進行形"
+  },
+  {
+   "kind": "A",
+   "src": "2021 プレ2",
+   "q": 2,
+   "lines": [
+    "A: Wow! This temple looks very old. When was it ( )?",
+    "B: This book says it's over 500 years old."
+   ],
+   "choices": [
+    "build",
+    "building",
+    "built",
+    "to build"
+   ],
+   "ans": "ウ",
+   "word": "built",
+   "full": [
+    "A: Wow! This temple looks very old. When was it ",
+    "built",
+    "?"
+   ],
+   "point": "受け身（過去分詞）"
+  },
+  {
+   "kind": "A",
+   "src": "2021 プレ2",
+   "q": 3,
+   "lines": [
+    "A: Did you jump ( ) than Jack?",
+    "B: Yes, I did. I jumped 60 centimeters."
+   ],
+   "choices": [
+    "high",
+    "higher",
+    "highest",
+    "as high as"
+   ],
+   "ans": "イ",
+   "word": "higher",
+   "full": [
+    "A: Did you jump ",
+    "higher",
+    " than Jack?"
+   ],
+   "point": "比較級"
+  },
+  {
+   "kind": "A",
+   "src": "2021 プレ3",
+   "q": 1,
+   "lines": [
+    "A: I love singing.",
+    "B: Me, too. It always ( ) me happy."
+   ],
+   "choices": [
+    "does",
+    "plays",
+    "gives",
+    "makes"
+   ],
+   "ans": "エ",
+   "word": "makes",
+   "full": [
+    "B: Me, too. It always ",
+    "makes",
+    " me happy."
+   ],
+   "point": "make＋人＋形容詞"
+  },
+  {
+   "kind": "A",
+   "src": "2021 プレ3",
+   "q": 2,
+   "lines": [
+    "A: Do you want me ( ) you?",
+    "B: Yes, please. This question is too difficult for me."
+   ],
+   "choices": [
+    "help",
+    "helped",
+    "helping",
+    "to help"
+   ],
+   "ans": "エ",
+   "word": "to help",
+   "full": [
+    "A: Do you want me ",
+    "to help",
+    " you?"
+   ],
+   "point": "want＋人＋to ～"
+  },
+  {
+   "kind": "A",
+   "src": "2021 プレ3",
+   "q": 3,
+   "lines": [
+    "A: Who's the girl ( ) lunch under the tree?",
+    "B: She is my sister."
+   ],
+   "choices": [
+    "eat",
+    "eats",
+    "eating",
+    "ate"
+   ],
+   "ans": "ウ",
+   "word": "eating",
+   "full": [
+    "A: Who's the girl ",
+    "eating",
+    " lunch under the tree?"
+   ],
+   "point": "現在分詞の後置修飾"
+  },
+  {
+   "kind": "A",
+   "src": "2021 プレファイナル",
+   "q": 1,
+   "lines": [
+    "A: Ben, do you have many things ( ) this afternoon?",
+    "B: No. I'm free. Let's go to the park."
+   ],
+   "choices": [
+    "do",
+    "done",
+    "doing",
+    "to do"
+   ],
+   "ans": "エ",
+   "word": "to do",
+   "full": [
+    "A: Ben, do you have many things ",
+    "to do",
+    " this afternoon?"
+   ],
+   "point": "不定詞（形容詞的用法）"
+  },
+  {
+   "kind": "A",
+   "src": "2021 プレファイナル",
+   "q": 2,
+   "lines": [
+    "A: It has ( ) cold for a week.",
+    "B: Yes. I hope it will be warm tomorrow."
+   ],
+   "choices": [
+    "is",
+    "was",
+    "been",
+    "be"
+   ],
+   "ans": "ウ",
+   "word": "been",
+   "full": [
+    "A: It has ",
+    "been",
+    " cold for a week."
+   ],
+   "point": "現在完了（継続）"
+  },
+  {
+   "kind": "A",
+   "src": "2021 プレファイナル",
+   "q": 3,
+   "lines": [
+    "A: Is this the bag which was ( ) by your aunt?",
+    "B: Yes. It's my favorite."
+   ],
+   "choices": [
+    "makes",
+    "made",
+    "making",
+    "make"
+   ],
+   "ans": "イ",
+   "word": "made",
+   "full": [
+    "A: Is this the bag which was ",
+    "made",
+    " by your aunt?"
+   ],
+   "point": "受け身（過去分詞）"
+  },
+  {
+   "kind": "A",
+   "src": "2020 県模試7月",
+   "q": 1,
+   "lines": [
+    "A: ( ) Emily at her house yesterday?",
+    "B: Sorry, I don't know. Please ask her."
+   ],
+   "choices": [
+    "Is",
+    "Was",
+    "Are",
+    "Were"
+   ],
+   "ans": "イ",
+   "word": "Was",
+   "full": [
+    "A: ",
+    "Was",
+    " Emily at her house yesterday?"
+   ],
+   "point": "be動詞の過去形"
+  },
+  {
+   "kind": "A",
+   "src": "2020 県模試7月",
+   "q": 2,
+   "lines": [
+    "A: Do you know that woman? She is ( ) the guitar over there.",
+    "B: Yes, I do. She is Tomoyuki's mother."
+   ],
+   "choices": [
+    "practice",
+    "practices",
+    "practicing",
+    "practiced"
+   ],
+   "ans": "ウ",
+   "word": "practicing",
+   "full": [
+    "A: Do you know that woman? She is ",
+    "practicing",
+    " the guitar over there."
+   ],
+   "point": "現在進行形"
+  },
+  {
+   "kind": "A",
+   "src": "2020 県模試7月",
+   "q": 3,
+   "lines": [
+    "A: You didn't come to the music event at Green Park yesterday. Why?",
+    "B: I'm sorry, ( ) I was very tired and it was very hot."
+   ],
+   "choices": [
+    "so",
+    "if",
+    "but",
+    "or"
+   ],
+   "ans": "ウ",
+   "word": "but",
+   "full": [
+    "B: I'm sorry, ",
+    "but",
+    " I was very tired and it was very hot."
+   ],
+   "point": "接続詞 but"
+  },
+  {
+   "kind": "A",
+   "src": "2020 県模試8月",
+   "q": 1,
+   "lines": [
+    "A: Hiroshi, you are late! Why?",
+    "B: I got ( ) late this morning and missed the train."
+   ],
+   "choices": [
+    "on",
+    "off",
+    "up",
+    "to"
+   ],
+   "ans": "ウ",
+   "word": "up",
+   "full": [
+    "B: I got ",
+    "up",
+    " late this morning and missed the train."
+   ],
+   "point": "get up"
+  },
+  {
+   "kind": "A",
+   "src": "2020 県模試8月",
+   "q": 2,
+   "lines": [
+    "A: I saw many Japanese people in Sydney during my stay last month.",
+    "B: Yes. A lot of Japanese people ( ) in Australia now."
+   ],
+   "choices": [
+    "lived",
+    "lives",
+    "live",
+    "is living"
+   ],
+   "ans": "ウ",
+   "word": "live",
+   "full": [
+    "B: Yes. A lot of Japanese people ",
+    "live",
+    " in Australia now."
+   ],
+   "point": "現在形（主語が複数）"
+  },
+  {
+   "kind": "A",
+   "src": "2020 県模試8月",
+   "q": 3,
+   "lines": [
+    "A: How ( ) cups do you need for the party today?",
+    "B: Eleven. Please put them on that table."
+   ],
+   "choices": [
+    "tall",
+    "many",
+    "often",
+    "old"
+   ],
+   "ans": "イ",
+   "word": "many",
+   "full": [
+    "A: How ",
+    "many",
+    " cups do you need for the party today?"
+   ],
+   "point": "How many ＋複数名詞"
+  },
+  {
+   "kind": "A",
+   "src": "2020 県模試12月",
+   "q": 1,
+   "lines": [
+    "A: Excuse me. I want to go to City Park. ( ) bus should I take?",
+    "B: Take Bus No. 6.",
+    "A: I see. Thank you very much."
+   ],
+   "choices": [
+    "When",
+    "Where",
+    "Which",
+    "Why"
+   ],
+   "ans": "ウ",
+   "word": "Which",
+   "full": [
+    "A: Excuse me. I want to go to City Park. ",
+    "Which",
+    " bus should I take?"
+   ],
+   "point": "Which ＋名詞"
+  },
+  {
+   "kind": "A",
+   "src": "2020 県模試12月",
+   "q": 2,
+   "lines": [
+    "A: This coat is good, but it's too small. Do you have a bigger ( )?",
+    "B: Yes, we do. Well, how about this?",
+    "A: It looks OK. I'll take it."
+   ],
+   "choices": [
+    "one",
+    "that",
+    "it",
+    "any"
+   ],
+   "ans": "ア",
+   "word": "one",
+   "full": [
+    "A: This coat is good, but it's too small. Do you have a bigger ",
+    "one",
+    "?"
+   ],
+   "point": "代名詞 one"
+  },
+  {
+   "kind": "A",
+   "src": "2020 県模試12月",
+   "q": 3,
+   "lines": [
+    "A: I don't see your brother these days.",
+    "B: He has been in Tokyo ( ) the end of September.",
+    "A: Oh, when will he come back?"
+   ],
+   "choices": [
+    "at",
+    "since",
+    "in",
+    "for"
+   ],
+   "ans": "イ",
+   "word": "since",
+   "full": [
+    "B: He has been in Tokyo ",
+    "since",
+    " the end of September."
+   ],
+   "point": "現在完了＋since"
+  },
+  {
+   "kind": "A",
+   "src": "2020 県模試1月",
+   "q": 1,
+   "lines": [
+    "A: I was very ( ) and went to bed early last night.",
+    "B: Me, too! We walked all day yesterday and I could not do anything last night!"
+   ],
+   "choices": [
+    "excited",
+    "fine",
+    "tired",
+    "interested"
+   ],
+   "ans": "ウ",
+   "word": "tired",
+   "full": [
+    "A: I was very ",
+    "tired",
+    " and went to bed early last night."
+   ],
+   "point": "形容詞（語い）"
+  },
+  {
+   "kind": "A",
+   "src": "2020 県模試1月",
+   "q": 2,
+   "lines": [
+    "A: Where were you in the morning? I called you, but you were not at home.",
+    "B: I stopped ( ) my homework and went shopping."
+   ],
+   "choices": [
+    "does",
+    "doing",
+    "did",
+    "do"
+   ],
+   "ans": "イ",
+   "word": "doing",
+   "full": [
+    "B: I stopped ",
+    "doing",
+    " my homework and went shopping."
+   ],
+   "point": "stop＋動名詞"
+  },
+  {
+   "kind": "A",
+   "src": "2020 県模試1月",
+   "q": 3,
+   "lines": [
+    "A: How ( ) do you go to the movies?",
+    "B: Once in a month! I always go with my sister."
+   ],
+   "choices": [
+    "old",
+    "high",
+    "often",
+    "long"
+   ],
+   "ans": "ウ",
+   "word": "often",
+   "full": [
+    "A: How ",
+    "often",
+    " do you go to the movies?"
+   ],
+   "point": "How often ～?"
+  },
+  {
+   "kind": "A",
+   "src": "2020 県模試2月",
+   "q": 1,
+   "lines": [
+    "A: Kenta, did you do your math homework?",
+    "B: Yes. I ( ) it last night."
+   ],
+   "choices": [
+    "finish",
+    "finished",
+    "am finishing",
+    "have finished"
+   ],
+   "ans": "イ",
+   "word": "finished",
+   "full": [
+    "B: Yes. I ",
+    "finished",
+    " it last night."
+   ],
+   "point": "過去形"
+  },
+  {
+   "kind": "A",
+   "src": "2020 県模試2月",
+   "q": 2,
+   "lines": [
+    "A: What do we have to talk about today? Do you have any ideas?",
+    "B: I want everyone to think about ( ) we should do to make our river clean."
+   ],
+   "choices": [
+    "when",
+    "where",
+    "what",
+    "why"
+   ],
+   "ans": "ウ",
+   "word": "what",
+   "full": [
+    "B: I want everyone to think about ",
+    "what",
+    " we should do to make our river clean."
+   ],
+   "point": "間接疑問 what"
+  },
+  {
+   "kind": "A",
+   "src": "2020 県模試2月",
+   "q": 3,
+   "lines": [
+    "A: Let's play soccer after school.",
+    "B: Sorry, I can't. I have to take care ( ) my brother today."
+   ],
+   "choices": [
+    "of",
+    "on",
+    "at",
+    "for"
+   ],
+   "ans": "ア",
+   "word": "of",
+   "full": [
+    "B: Sorry, I can't. I have to take care ",
+    "of",
+    " my brother today."
+   ],
+   "point": "take care of ～"
+  },
+  {
+   "kind": "A",
+   "src": "2020 プレ1",
+   "q": 1,
+   "lines": [
+    "A: ( ) will Mike come to Japan?",
+    "B: Next week."
+   ],
+   "choices": [
+    "What",
+    "When",
+    "Where",
+    "How"
+   ],
+   "ans": "イ",
+   "word": "When",
+   "full": [
+    "A: ",
+    "When",
+    " will Mike come to Japan?"
+   ],
+   "point": "疑問詞 when"
+  },
+  {
+   "kind": "A",
+   "src": "2020 プレ1",
+   "q": 2,
+   "lines": [
+    "A: Can I go to the park now?",
+    "B: No, Jim. ( ) your homework before that."
+   ],
+   "choices": [
+    "Do",
+    "Does",
+    "Doing",
+    "Did"
+   ],
+   "ans": "ア",
+   "word": "Do",
+   "full": [
+    "B: No, Jim. ",
+    "Do",
+    " your homework before that."
+   ],
+   "point": "命令文"
+  },
+  {
+   "kind": "A",
+   "src": "2020 プレ1",
+   "q": 3,
+   "lines": [
+    "A: Do you have a pencil? I don't have mine now.",
+    "B: Yes. I have two, so you can use one. ( )."
+   ],
+   "choices": [
+    "I'll take it",
+    "Let's do it",
+    "Here you are",
+    "Thank you"
+   ],
+   "ans": "ウ",
+   "word": "Here you are",
+   "full": [
+    "B: Yes. I have two, so you can use one. ",
+    "Here you are",
+    "."
+   ],
+   "point": "会話表現 Here you are."
+  },
+  {
+   "kind": "A",
+   "src": "2020 プレ2",
+   "q": 1,
+   "lines": [
+    "A: This bag is very nice! How ( ) is it?",
+    "B: It's usually fifteen dollars, but it's only ten dollars today."
+   ],
+   "choices": [
+    "many",
+    "much",
+    "long",
+    "often"
+   ],
+   "ans": "イ",
+   "word": "much",
+   "full": [
+    "A: This bag is very nice! How ",
+    "much",
+    " is it?"
+   ],
+   "point": "How much ～?（値段）"
+  },
+  {
+   "kind": "A",
+   "src": "2020 プレ2",
+   "q": 2,
+   "lines": [
+    "A: How was the trip to Nagano?",
+    "B: It was great. A lot of stars ( ) from the hotel at night were very beautiful."
+   ],
+   "choices": [
+    "sees",
+    "saw",
+    "seen",
+    "were seen"
+   ],
+   "ans": "ウ",
+   "word": "seen",
+   "full": [
+    "B: It was great. A lot of stars ",
+    "seen",
+    " from the hotel at night were very beautiful."
+   ],
+   "point": "過去分詞の後置修飾"
+  },
+  {
+   "kind": "A",
+   "src": "2020 プレ2",
+   "q": 3,
+   "lines": [
+    "A: How about more curry and rice?",
+    "B: ( ), I'm full. Can I have more Japanese tea?"
+   ],
+   "choices": [
+    "Yes, please",
+    "All right",
+    "No, thank you",
+    "Sure"
+   ],
+   "ans": "ウ",
+   "word": "No, thank you",
+   "full": [
+    "B: ",
+    "No, thank you",
+    ", I'm full. Can I have more Japanese tea?"
+   ],
+   "point": "会話表現 No, thank you."
+  },
+  {
+   "kind": "A",
+   "src": "2020 プレ3",
+   "q": 1,
+   "lines": [
+    "A: ( ) your father and mother home today?",
+    "B: No. They sometimes work on Sundays."
+   ],
+   "choices": [
+    "Do",
+    "Does",
+    "Is",
+    "Are"
+   ],
+   "ans": "エ",
+   "word": "Are",
+   "full": [
+    "A: ",
+    "Are",
+    " your father and mother home today?"
+   ],
+   "point": "be動詞（主語が複数）"
+  },
+  {
+   "kind": "A",
+   "src": "2020 プレ3",
+   "q": 2,
+   "lines": [
+    "A: It's Sunday and you don't have any classes, right?",
+    "B: Right. I'm going to school ( ) basketball for the game next month."
+   ],
+   "choices": [
+    "practice",
+    "to practice",
+    "practices",
+    "practicing"
+   ],
+   "ans": "イ",
+   "word": "to practice",
+   "full": [
+    "B: Right. I'm going to school ",
+    "to practice",
+    " basketball for the game next month."
+   ],
+   "point": "不定詞（目的）"
+  },
+  {
+   "kind": "A",
+   "src": "2020 プレ3",
+   "q": 3,
+   "lines": [
+    "A: I'm hungry. I want to eat hamburgers for lunch.",
+    "B: ( ). I'm hungry, too. I know a good hamburger shop. Let's go there now."
+   ],
+   "choices": [
+    "I'm sorry",
+    "OK",
+    "Yes, please",
+    "No, thank you"
+   ],
+   "ans": "イ",
+   "word": "OK",
+   "full": [
+    "B: ",
+    "OK",
+    ". I'm hungry, too. I know a good hamburger shop. Let's go there now."
+   ],
+   "point": "会話表現"
+  },
+  {
+   "kind": "A",
+   "src": "2020 プレファイナル",
+   "q": 1,
+   "lines": [
+    "A: Do you know ( ) Sam went home?",
+    "B: Yes. He had to go to a language school, so he went home."
+   ],
+   "choices": [
+    "which",
+    "because",
+    "why",
+    "what"
+   ],
+   "ans": "ウ",
+   "word": "why",
+   "full": [
+    "A: Do you know ",
+    "why",
+    " Sam went home?"
+   ],
+   "point": "間接疑問 why"
+  },
+  {
+   "kind": "A",
+   "src": "2020 プレファイナル",
+   "q": 2,
+   "lines": [
+    "A: What ( ) you give your brother for his birthday last week?",
+    "B: A new dictionary. He sometimes said he wanted a new one."
+   ],
+   "choices": [
+    "do",
+    "are",
+    "did",
+    "have"
+   ],
+   "ans": "ウ",
+   "word": "did",
+   "full": [
+    "A: What ",
+    "did",
+    " you give your brother for his birthday last week?"
+   ],
+   "point": "一般動詞の過去の疑問文"
+  },
+  {
+   "kind": "A",
+   "src": "2020 プレファイナル",
+   "q": 3,
+   "lines": [
+    "A: Which bag should I buy? Do you think this blue one is better for me?",
+    "B: ( ). I think that yellow one is better for you."
+   ],
+   "choices": [
+    "I don't think so",
+    "I agree",
+    "That's right",
+    "Yes, let's"
+   ],
+   "ans": "ア",
+   "word": "I don't think so",
+   "full": [
+    "B: ",
+    "I don't think so",
+    ". I think that yellow one is better for you."
+   ],
+   "point": "会話表現 I don't think so."
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+【引き継ぎメモ】文殊 英語 並べ替え・適語選択 解説ページ（QR）
+- GitHubリポジトリ: mj8748121/monju-mosi-eigo-kaisetsu （Public・空）
+- 公開URL形: https://mj8748121.github.io/monju-mosi-eigo-kaisetsu/mogi/<回ID>.html  例: 2025-ken07
+- 方針: 解説ページに問題文全文は載せない（完成文＋解説のみ）／回ごとにQR1つ（全50）／noindex
+- gen/kaisetsu_2025ken07.py … 試作の解説データ（形式の見本）
+- gen/build_site.py … HTML生成（python3 build_site.py kaisetsu_2025ken07）
+- data/ … 並べ替え150問・適語選択114問のデータ（文法ポイント付き）
+- docs/ … 公開するフォルダ（GitHub Pagesは main / docs を指定、または中身をルートに置く）
+- 残り: 49回分の解説作成、「同じ文法の問題」リンク自動生成、QR50個を解答Wordへ追加、県立入試の追加
