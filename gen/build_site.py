@@ -34,6 +34,7 @@ ol.steps li{position:relative;padding:0 0 12px 40px;counter-increment:s;font-siz
 ol.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;text-align:center;line-height:28px;font-size:14px}
 ol.steps b{color:var(--ink);background:linear-gradient(transparent 60%,var(--mark) 60%)}
 .st{display:block;font-weight:700;font-size:13px;color:var(--sub)}
+.altn{font-size:13px;color:var(--sub);margin:-4px 0 8px}
 .trap{background:var(--warn-bg);border-radius:10px;padding:8px 12px;font-size:14px;margin:0 0 12px}
 .trap .lb{color:var(--warn);font-weight:700;display:block;font-size:13px}
 .same{font-size:13px;color:var(--sub);margin:0 0 12px}
@@ -44,6 +45,9 @@ footer{text-align:center;color:var(--sub);font-size:12px;padding:20px}
 def sent(d):
     e = html.escape
     return f'<p class="en">{e(d["pre"])}<mark>{e(d["ans"])}</mark>{e(d["post"])}</p>'
+
+def altnote(d):
+    return f'<p class="altn">別解：{html.escape(d["alt"])}</p>' if d.get('alt') else ''
 
 def steps(d):
     li = ''.join(f'<li><span class="st">{t}</span>{body}</li>' for t, body in d['steps'])
@@ -56,7 +60,7 @@ def page(ex):
     cards_n = ''.join(f'''<section class="card" id="n{d['q']}">
 <div class="qh"><span class="qn">問{d['q']}</span><span class="pt">{html.escape(d['point'])}</span></div>
 <p class="scene">場面：{html.escape(d['scene'])}</p>{sent(d)}<p class="jp">{html.escape(d['jp'])}</p>
-<span class="ans">答え　{d['order']}</span>{steps(d)}</section>''' for d in ex['narabi'])
+<span class="ans">答え　{d['order']}</span>{altnote(d)}{steps(d)}</section>''' for d in ex['narabi'])
     cards_t = ''.join(f'''<section class="card" id="t{i}">
 <div class="qh"><span class="qn">{d['q']}</span><span class="pt">{html.escape(d['point'])}</span></div>
 {sent(d)}<p class="jp">{html.escape(d['jp'])}</p>

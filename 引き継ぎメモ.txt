@@ -1,9 +1,20 @@
 【引き継ぎメモ】文殊 英語 並べ替え・適語選択 解説ページ（QR）
-- GitHubリポジトリ: mj8748121/monju-mosi-eigo-kaisetsu （Public・空）
+- GitHubリポジトリ: mj8748121/monju-mosi-eigo-kaisetsu （Public）
 - 公開URL形: https://mj8748121.github.io/monju-mosi-eigo-kaisetsu/mogi/<回ID>.html  例: 2025-ken07
+  回IDは「年度-種別」: ken07/ken08/ken12/ken01/ken02（県模試）, pre1/pre2/pre3/prefinal（プレ入試）
+- GitHub Pages は Settings > Pages で「main / docs」を指定する
 - 方針: 解説ページに問題文全文は載せない（完成文＋解説のみ）／回ごとにQR1つ（全50）／noindex
-- gen/kaisetsu_2025ken07.py … 試作の解説データ（形式の見本）
-- gen/build_site.py … HTML生成（python3 build_site.py kaisetsu_2025ken07）
-- data/ … 並べ替え150問・適語選択114問のデータ（文法ポイント付き）
-- docs/ … 公開するフォルダ（GitHub Pagesは main / docs を指定、または中身をルートに置く）
-- 残り: 49回分の解説作成、「同じ文法の問題」リンク自動生成、QR50個を解答Wordへ追加、県立入試の追加
+  和訳は画面に出る英文（その話者の発言）だけを訳す。別解がある問題は「別解」を表示する。
+
+■ 構成
+- data/data.json … 並べ替え150問・適語選択114ブロック（=150問）（文法ポイント付き）。data_narabi.py / data_tekigo.py は元データ
+- gen/kai/y2020.py〜y2025.py … 回ごとの解説文（場面・和訳・手順・まちがえやすい点）。N() が並べ替え、T() が適語選択
+- gen/kaisetsu_2025ken07.py … 試作（2025 県模試7月だけはこれをそのまま使用）
+- gen/build_site.py … 1回分のHTML生成（デザイン）
+- gen/build_all.py … 全50回を生成。使い方: cd gen && python3 build_all.py
+  （データの正解順と完成文の食い違い、解説の未登録を検出する。--partial で揃っている回だけ生成）
+- docs/ … 公開するフォルダ
+
+■ 状況
+- 全50回（並べ替え150問・適語選択150問、計300問）の解説ページ作成済み
+- 残り: 「同じ文法の問題」リンク自動生成、QR50個を解答Wordへ追加、県立入試の追加
