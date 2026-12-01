@@ -2,9 +2,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>2025年度　県模試　12月｜英語解説</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+<script>try{if(localStorage.getItem("monju_ok")!=="1")document.documentElement.className="locked"}catch(e){document.documentElement.className="locked"}</script>
 <style>
 :root{--bg:#f6f5f1;--card:#fff;--ink:#1f2328;--sub:#5b6168;--line:#e3e1da;--bar:#555;--accent:#0f6b5c;--accent-bg:#e4f2ee;--warn:#b4441c;--warn-bg:#fbeee8;--mark:#fff1a8}
 @media (prefers-color-scheme:dark){:root{--bg:#16181b;--card:#1f2226;--ink:#e8e6e1;--sub:#a3a8ae;--line:#33373c;--bar:#3a3d42;--accent:#5cc4ad;--accent-bg:#183a33;--warn:#f08a64;--warn-bg:#3a2219;--mark:#5a4d12}}
+
+.locked header,.locked nav,.locked main,.locked footer{display:none}
+#gate{display:none;min-height:100vh;align-items:center;justify-content:center;padding:20px}
+.locked #gate{display:flex}
+#gate .box{background:var(--card);border:1px solid var(--line);border-radius:12px;max-width:420px;width:100%;padding:24px 20px}
+#gate h1{font-size:18px;margin:0 0 4px}
+#gate p{margin:8px 0;font-size:14px;color:var(--sub)}
+#gate input[type=text]{width:100%;font-size:22px;letter-spacing:.3em;text-align:center;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#gate label.ck{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin:14px 0}
+#gate label.ck input{margin-top:5px}
+#gate button{width:100%;font-size:16px;padding:12px;border:0;border-radius:8px;background:var(--accent);color:#fff;font-weight:700}
+#gate button:disabled{opacity:.4}
+#gate .err{color:var(--warn);font-size:13px;min-height:1.2em}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;font-size:16px;line-height:1.75;-webkit-text-size-adjust:100%}
 header{background:var(--bar);color:#fff;padding:14px 16px 12px}
@@ -41,6 +55,19 @@ ol.steps b{color:var(--ink);background:linear-gradient(transparent 60%,var(--mar
 .same span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 10px;margin:4px 4px 0 0;color:var(--ink)}
 footer{text-align:center;color:var(--sub);font-size:12px;padding:20px}
 </style></head><body>
+<div id="gate"><div class="box"><h1>文殊　英語解説</h1>
+<p>この解説は<b>文殊の塾生専用</b>です。生徒番号（5けたの数字）を入力してください。</p>
+<input id="sn" type="text" inputmode="numeric" maxlength="5" autocomplete="off" placeholder="●●●●●" aria-label="生徒番号">
+<div class="err" id="gerr"></div>
+<label class="ck"><input type="checkbox" id="gck"><span>私は文殊の塾生です。この解説は塾生の学習のためのものであり、塾生以外への共有・転載・公開はしません。</span></label>
+<button id="gbtn" disabled>解説を見る</button></div></div>
+<script>(function(){var sn=document.getElementById("sn"),ck=document.getElementById("gck"),b=document.getElementById("gbtn"),e=document.getElementById("gerr");
+function ok(){return /^[0-9]{5}$/.test(sn.value)&&ck.checked}
+function upd(){b.disabled=!ok()}
+sn.addEventListener("input",function(){sn.value=sn.value.replace(/[０-９]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-65248)}).replace(/[^0-9]/g,"");e.textContent="";upd()});
+ck.addEventListener("change",upd);
+b.addEventListener("click",function(){if(!ok()){e.textContent="5けたの数字を入力し、チェックを入れてください";return}
+try{localStorage.setItem("monju_ok","1")}catch(x){}document.documentElement.className=""});})();</script>
 <header><div class="k">文殊　英語 並べ替え・適語選択　解説</div><h1>2025年度　県模試　12月</h1></header>
 <nav><a href="#narabi">並べ替え</a><a href="#tekigo">適語選択</a></nav>
 <main><h2 id="narabi">並べ替え</h2><section class="card" id="n1">
